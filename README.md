@@ -34,13 +34,15 @@ This project analyzes **500 synthetic supermarket transactions** from January to
 - Monthly Sales Trend
 - Customer Rating Analysis
 
-## Project Files
-- `analysis.py` – Python analysis script
-- `cleaned_supermarket_sales.csv` – Cleaned dataset
-- `supermarket_sales_practice_dataset.xlsx` – Excel dataset
-- `Supermarket_Sales_Analysis.pbix` – Power BI dashboard
-- `Supermarket_Sales_Analysis_Documentation.docx` – Project documentation
-- PNG files – Dashboard and analysis charts
+## 📁 Project Files
+
+- [Python Analysis Script](analysis.py)
+- [Cleaned Sales Dataset](cleaned_supermarket_sales.csv)
+- [Excel Dataset](supermarket_sales_practice_dataset.xlsx)
+- [Power BI Dashboard](Supermarket_Sales_Analysis.pbix)
+- [Project Documentation](Supermarket_Sales_Analysis_Documentation.docx)
+- [SQL Queries](supermarket_analysis.sql)
+- [Dashboard Image](PowerBI_Dashboard.png)
 - [SQL Queries](supermarket_analysis.sql) – 10 SQL queries for sales analysis
 
 ## Important Note
