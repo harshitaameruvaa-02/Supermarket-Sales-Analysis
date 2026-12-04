@@ -14,7 +14,8 @@ This project analyzes **500 synthetic supermarket transactions** from January to
 - **SQL:** SQLite for querying and analysing sales data
 - **Power BI:** Interactive dashboard, KPI cards, charts, and slicers
 
-## Key Performance Indicators
+## 📊 Key Performance Indicators
+
 | Metric | Value |
 |---|---:|
 | Total Sales | ₹729,025.10 |
