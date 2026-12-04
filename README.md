@@ -86,3 +86,13 @@ This project demonstrates an end-to-end data analytics workflow, from data prepa
 **Harshita Meruva**
 
 Data Analytics Project | 2026
+---
+
+## 📬 Connect With Me
+
+- **GitHub:** [Visit My GitHub Profile](https://github.com/harshitaameruvaa-02)
+- **Project Repository:** [Supermarket Sales Analysis](https://github.com/harshitaameruvaa-02/Supermarket-Sales-Analysis)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
