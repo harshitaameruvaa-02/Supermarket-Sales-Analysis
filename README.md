@@ -40,6 +40,7 @@ This project analyzes **500 synthetic supermarket transactions** from January to
 - `Supermarket_Sales_Analysis.pbix` – Power BI dashboard
 - `Supermarket_Sales_Analysis_Documentation.docx` – Project documentation
 - PNG files – Dashboard and analysis charts
+- [SQL Queries](supermarket_analysis.sql) – 10 SQL queries for sales analysis
 
 ## Important Note
 This is an educational project using synthetic practice data, not actual business transactions. In this dataset, Gross Income equals Tax 5 Percent, so it should not be interpreted as net profit.
