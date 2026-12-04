@@ -1,2 +1,48 @@
-# Supermarket-Sales-Analysis
-End-to-end analysis of 500 synthetic supermarket transactions using Excel, Python (Pandas, Matplotlib), SQL, and Power BI. Includes data cleaning, KPI analysis, sales trends, and an interactive dashboard to explore business performance.
+# Supermarket Sales Analysis
+
+## Project Overview
+An end-to-end data analytics project using Excel, Python, SQL, and Power BI to explore supermarket sales data and identify business trends.
+
+This project analyzes **500 synthetic supermarket transactions** from January to June 2026.
+
+## Dashboard Preview
+![Power BI Dashboard](PowerBI_Dashboard.png)
+
+## Tools & Technologies
+- **Excel:** Data cleaning, formulas, pivot tables, and charts
+- **Python:** Pandas and Matplotlib for data analysis and visualization
+- **SQL:** SQLite for querying and analysing sales data
+- **Power BI:** Interactive dashboard, KPI cards, charts, and slicers
+
+## Key Performance Indicators
+| Metric | Value |
+|---|---:|
+| Total Sales | ₹729,025.10 |
+| Total Bills | 500 |
+| Total Quantity | 2,762 |
+| Average Sales | ₹1,458.05 |
+| Highest Bill | ₹5,134.08 |
+| Lowest Bill | ₹26.08 |
+| Average Customer Rating | 6.89 |
+
+## Analysis Performed
+- City-wise Sales Analysis
+- Product-wise Sales Analysis
+- Payment Method Analysis
+- Gender-wise Sales Analysis
+- Monthly Sales Trend
+- Customer Rating Analysis
+
+## Project Files
+- `analysis.py` – Python analysis script
+- `cleaned_supermarket_sales.csv` – Cleaned dataset
+- `supermarket_sales_practice_dataset.xlsx` – Excel dataset
+- `Supermarket_Sales_Analysis.pbix` – Power BI dashboard
+- `Supermarket_Sales_Analysis_Documentation.docx` – Project documentation
+- PNG files – Dashboard and analysis charts
+
+## Important Note
+This is an educational project using synthetic practice data, not actual business transactions. In this dataset, Gross Income equals Tax 5 Percent, so it should not be interpreted as net profit.
+
+## Conclusion
+This project demonstrates an end-to-end data analytics workflow, from data preparation and querying to visualization and dashboard development.
