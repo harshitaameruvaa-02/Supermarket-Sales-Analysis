@@ -47,3 +47,40 @@ This is an educational project using synthetic practice data, not actual busines
 
 ## Conclusion
 This project demonstrates an end-to-end data analytics workflow, from data preparation and querying to visualization and dashboard development.
+## 📊 Data Visualization Gallery
+
+### City-wise Sales
+![City Sales](city_sales.png)
+
+### Product-wise Sales
+![Product Sales](product_sales.png)
+
+### Monthly Sales Trends
+![Monthly Sales](monthly_sales.png)
+
+### Payment Method Analysis
+![Payment Analysis](payment_analysis.png)
+
+### Gender-wise Sales
+![Gender Analysis](gender_analysis.png)
+
+### Customer Rating Analysis
+![Customer Rating](customer_rating.png)
+
+### Additional Dashboard View
+![Supermarket Dashboard](supermarket_dashboard.png)
+
+---
+
+## 🚀 Future Improvements
+
+- Add more interactive dashboard features.
+- Analyze customer purchasing patterns.
+- Explore advanced sales forecasting.
+- Improve business performance reporting.
+
+## 👩‍💻 Project Author
+
+**Harshita Meruva**
+
+Data Analytics Project | 2026
