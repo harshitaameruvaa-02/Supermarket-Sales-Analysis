@@ -1,0 +1,501 @@
+Invoice_ID,Branch,City,Customer_Type,Gender,Product_Line,Unit_Price,Quantity,Tax_5_Percent,Total,Date,Time,Payment,COGS,Gross_Margin_Percentage,Gross_Income,Rating,Month
+INV0001,C,Guntur,Member,Female,Fashion,400.31,8,160.12,3362.6,2026-03-16,19:23,Cash,3202.48,4.7619,160.12,7.6,2026-03
+INV0002,C,Guntur,Normal,Male,Health and Beauty,20.09,2,2.01,42.19,2026-02-07,10:59,Cash,40.18,4.7619,2.01,7.7,2026-02
+INV0003,B,Eluru,Member,Female,Electronics,267.13,9,120.21,2524.38,2026-06-19,20:59,E-wallet,2404.17,4.7619,120.21,6.7,2026-06
+INV0004,C,Guntur,Normal,Male,Food and Beverages,313.01,7,109.55,2300.62,2026-05-11,13:50,E-wallet,2191.07,4.7619,109.55,5.0,2026-05
+INV0005,C,Guntur,Normal,Male,Fashion,16.5,9,7.43,155.93,2026-01-09,18:52,Credit card,148.5,4.7619,7.43,8.1,2026-01
+INV0006,C,Guntur,Member,Female,Health and Beauty,344.8,8,137.92,2896.32,2026-03-22,12:49,Credit card,2758.4,4.7619,137.92,6.6,2026-03
+INV0007,B,Eluru,Member,Female,Fashion,277.89,6,83.37,1750.71,2026-02-13,10:09,Credit card,1667.34,4.7619,83.37,9.6,2026-02
+INV0008,C,Guntur,Normal,Female,Home and Lifestyle,461.72,8,184.69,3878.45,2026-02-09,13:15,Cash,3693.76,4.7619,184.69,5.6,2026-02
+INV0009,A,Vijayawada,Normal,Male,Home and Lifestyle,297.51,9,133.88,2811.47,2026-02-10,21:14,Cash,2677.59,4.7619,133.88,4.4,2026-02
+INV0010,C,Guntur,Normal,Male,Electronics,217.47,1,10.87,228.34,2026-03-22,16:34,E-wallet,217.47,4.7619,10.87,8.6,2026-03
+INV0011,A,Vijayawada,Member,Male,Food and Beverages,463.89,10,231.94,4870.84,2026-03-13,20:33,Cash,4638.9,4.7619,231.94,4.4,2026-03
+INV0012,C,Guntur,Member,Male,Health and Beauty,337.73,5,84.43,1773.08,2026-02-04,09:34,Cash,1688.65,4.7619,84.43,9.8,2026-02
+INV0013,C,Guntur,Member,Female,Health and Beauty,382.78,10,191.39,4019.19,2026-04-13,19:08,E-wallet,3827.8,4.7619,191.39,6.6,2026-04
+INV0014,B,Eluru,Member,Male,Food and Beverages,225.27,3,33.79,709.6,2026-02-21,21:31,Credit card,675.81,4.7619,33.79,4.8,2026-02
+INV0015,C,Guntur,Member,Male,Electronics,211.09,4,42.22,886.58,2026-03-27,20:01,Credit card,844.36,4.7619,42.22,8.8,2026-03
+INV0016,A,Vijayawada,Normal,Male,Electronics,61.69,4,12.34,259.1,2026-05-08,18:54,Cash,246.76,4.7619,12.34,5.9,2026-05
+INV0017,A,Vijayawada,Normal,Female,Food and Beverages,143.34,9,64.5,1354.56,2026-01-03,15:05,E-wallet,1290.06,4.7619,64.5,6.5,2026-01
+INV0018,A,Vijayawada,Normal,Male,Electronics,349.29,10,174.65,3667.55,2026-04-28,16:40,Cash,3492.9,4.7619,174.65,4.4,2026-04
+INV0019,B,Eluru,Normal,Female,Food and Beverages,481.6,7,168.56,3539.76,2026-04-11,09:55,Cash,3371.2,4.7619,168.56,5.6,2026-04
+INV0020,B,Eluru,Member,Female,Food and Beverages,256.31,6,76.89,1614.75,2026-05-09,11:01,Cash,1537.86,4.7619,76.89,6.9,2026-05
+INV0021,B,Eluru,Member,Female,Electronics,128.61,4,25.72,540.16,2026-05-25,14:23,Cash,514.44,4.7619,25.72,7.8,2026-05
+INV0022,B,Eluru,Member,Male,Electronics,205.42,1,10.27,215.69,2026-03-11,21:02,E-wallet,205.42,4.7619,10.27,5.3,2026-03
+INV0023,B,Eluru,Normal,Male,Home and Lifestyle,260.93,3,39.14,821.93,2026-06-10,16:38,Credit card,782.79,4.7619,39.14,9.0,2026-06
+INV0024,C,Guntur,Normal,Female,Health and Beauty,177.12,9,79.7,1673.78,2026-02-11,11:06,Credit card,1594.08,4.7619,79.7,9.9,2026-02
+INV0025,A,Vijayawada,Member,Male,Electronics,128.51,5,32.13,674.68,2026-01-09,17:34,E-wallet,642.55,4.7619,32.13,8.4,2026-01
+INV0026,C,Guntur,Normal,Female,Home and Lifestyle,429.6,6,128.88,2706.48,2026-03-16,09:07,Credit card,2577.6,4.7619,128.88,8.0,2026-03
+INV0027,B,Eluru,Member,Female,Sports and Travel,14.51,9,6.53,137.12,2026-05-26,10:01,Credit card,130.59,4.7619,6.53,6.7,2026-05
+INV0028,A,Vijayawada,Normal,Female,Health and Beauty,119.89,1,5.99,125.88,2026-01-21,12:55,E-wallet,119.89,4.7619,5.99,8.3,2026-01
+INV0029,A,Vijayawada,Normal,Female,Health and Beauty,275.84,3,41.38,868.9,2026-06-07,14:37,Cash,827.52,4.7619,41.38,6.9,2026-06
+INV0030,C,Guntur,Normal,Female,Home and Lifestyle,222.85,5,55.71,1169.96,2026-04-21,09:04,Cash,1114.25,4.7619,55.71,7.0,2026-04
+INV0031,C,Guntur,Normal,Male,Health and Beauty,386.59,1,19.33,405.92,2026-02-15,13:05,E-wallet,386.59,4.7619,19.33,8.5,2026-02
+INV0032,A,Vijayawada,Normal,Female,Electronics,464.88,1,23.24,488.12,2026-04-26,21:20,E-wallet,464.88,4.7619,23.24,5.6,2026-04
+INV0033,C,Guntur,Normal,Female,Health and Beauty,93.05,9,41.87,879.32,2026-02-27,11:39,Credit card,837.45,4.7619,41.87,4.6,2026-02
+INV0034,C,Guntur,Member,Female,Fashion,495.13,2,49.51,1039.77,2026-05-10,18:16,Cash,990.26,4.7619,49.51,4.8,2026-05
+INV0035,B,Eluru,Member,Male,Electronics,186.15,10,93.08,1954.58,2026-02-19,17:23,Cash,1861.5,4.7619,93.08,4.5,2026-02
+INV0036,C,Guntur,Member,Male,Health and Beauty,255.74,4,51.15,1074.11,2026-05-24,20:50,E-wallet,1022.96,4.7619,51.15,4.2,2026-05
+INV0037,B,Eluru,Member,Male,Electronics,56.05,7,19.62,411.97,2026-06-02,18:21,Credit card,392.35,4.7619,19.62,9.2,2026-06
+INV0038,A,Vijayawada,Member,Male,Electronics,28.3,6,8.49,178.29,2026-04-11,09:07,Cash,169.8,4.7619,8.49,5.6,2026-04
+INV0039,A,Vijayawada,Member,Male,Home and Lifestyle,234.06,6,70.22,1474.58,2026-04-04,11:54,Cash,1404.36,4.7619,70.22,9.8,2026-04
+INV0040,B,Eluru,Normal,Female,Electronics,168.25,1,8.41,176.66,2026-04-02,18:54,Credit card,168.25,4.7619,8.41,4.2,2026-04
+INV0041,A,Vijayawada,Normal,Female,Food and Beverages,49.63,9,22.33,469.0,2026-02-27,18:00,E-wallet,446.67,4.7619,22.33,5.5,2026-02
+INV0042,B,Eluru,Normal,Female,Sports and Travel,56.0,9,25.2,529.2,2026-05-09,21:38,E-wallet,504.0,4.7619,25.2,6.6,2026-05
+INV0043,A,Vijayawada,Normal,Female,Sports and Travel,215.6,10,107.8,2263.8,2026-03-27,17:28,Credit card,2156.0,4.7619,107.8,4.6,2026-03
+INV0044,C,Guntur,Member,Male,Fashion,29.96,4,5.99,125.83,2026-06-25,13:38,Cash,119.84,4.7619,5.99,6.8,2026-06
+INV0045,A,Vijayawada,Normal,Female,Home and Lifestyle,205.27,10,102.63,2155.33,2026-02-03,12:30,Credit card,2052.7,4.7619,102.63,7.8,2026-02
+INV0046,B,Eluru,Member,Female,Home and Lifestyle,255.51,8,102.2,2146.28,2026-01-16,16:15,E-wallet,2044.08,4.7619,102.2,9.7,2026-01
+INV0047,C,Guntur,Member,Male,Food and Beverages,402.47,2,40.25,845.19,2026-06-10,21:50,E-wallet,804.94,4.7619,40.25,9.6,2026-06
+INV0048,C,Guntur,Normal,Female,Home and Lifestyle,412.01,8,164.8,3460.88,2026-01-29,21:11,E-wallet,3296.08,4.7619,164.8,6.3,2026-01
+INV0049,A,Vijayawada,Member,Female,Fashion,56.28,3,8.44,177.28,2026-01-08,21:25,Credit card,168.84,4.7619,8.44,4.1,2026-01
+INV0050,B,Eluru,Normal,Male,Sports and Travel,137.74,7,48.21,1012.39,2026-04-24,21:10,Cash,964.18,4.7619,48.21,4.2,2026-04
+INV0051,A,Vijayawada,Normal,Male,Sports and Travel,403.71,9,181.67,3815.06,2026-06-01,11:48,E-wallet,3633.39,4.7619,181.67,6.5,2026-06
+INV0052,B,Eluru,Member,Male,Sports and Travel,132.51,8,53.0,1113.08,2026-01-12,09:54,Cash,1060.08,4.7619,53.0,8.4,2026-01
+INV0053,C,Guntur,Member,Male,Home and Lifestyle,60.53,1,3.03,63.56,2026-04-22,17:21,Cash,60.53,4.7619,3.03,9.4,2026-04
+INV0054,A,Vijayawada,Member,Male,Food and Beverages,36.21,9,16.29,342.18,2026-01-28,12:18,Credit card,325.89,4.7619,16.29,7.8,2026-01
+INV0055,A,Vijayawada,Normal,Female,Sports and Travel,54.94,9,24.72,519.18,2026-02-22,15:15,Cash,494.46,4.7619,24.72,4.7,2026-02
+INV0056,A,Vijayawada,Normal,Female,Fashion,252.27,7,88.29,1854.18,2026-05-13,11:22,Cash,1765.89,4.7619,88.29,6.1,2026-05
+INV0057,B,Eluru,Normal,Male,Home and Lifestyle,484.64,9,218.09,4579.85,2026-05-25,21:37,E-wallet,4361.76,4.7619,218.09,6.6,2026-05
+INV0058,B,Eluru,Normal,Female,Sports and Travel,204.36,10,102.18,2145.78,2026-06-14,14:18,Cash,2043.6,4.7619,102.18,6.2,2026-06
+INV0059,A,Vijayawada,Member,Male,Home and Lifestyle,474.15,9,213.37,4480.72,2026-03-11,20:30,E-wallet,4267.35,4.7619,213.37,8.7,2026-03
+INV0060,B,Eluru,Normal,Female,Health and Beauty,355.49,10,177.75,3732.65,2026-06-22,21:49,Credit card,3554.9,4.7619,177.75,4.3,2026-06
+INV0061,A,Vijayawada,Member,Female,Sports and Travel,413.17,7,144.61,3036.8,2026-04-02,17:59,Cash,2892.19,4.7619,144.61,4.5,2026-04
+INV0062,A,Vijayawada,Normal,Male,Sports and Travel,119.56,6,35.87,753.23,2026-06-09,21:46,Cash,717.36,4.7619,35.87,4.3,2026-06
+INV0063,A,Vijayawada,Normal,Female,Electronics,496.55,5,124.14,2606.89,2026-01-20,17:17,E-wallet,2482.75,4.7619,124.14,7.8,2026-01
+INV0064,B,Eluru,Member,Male,Health and Beauty,154.3,1,7.72,162.02,2026-01-03,15:56,E-wallet,154.3,4.7619,7.72,5.7,2026-01
+INV0065,B,Eluru,Normal,Male,Home and Lifestyle,233.27,5,58.32,1224.67,2026-06-13,18:07,Credit card,1166.35,4.7619,58.32,5.4,2026-06
+INV0066,A,Vijayawada,Member,Female,Food and Beverages,487.45,6,146.23,3070.93,2026-06-10,13:19,Cash,2924.7,4.7619,146.23,8.1,2026-06
+INV0067,A,Vijayawada,Member,Male,Fashion,75.26,3,11.29,237.07,2026-04-25,13:46,Cash,225.78,4.7619,11.29,6.5,2026-04
+INV0068,B,Eluru,Member,Male,Food and Beverages,434.37,5,108.59,2280.44,2026-04-28,09:17,E-wallet,2171.85,4.7619,108.59,4.9,2026-04
+INV0069,A,Vijayawada,Normal,Female,Electronics,377.29,9,169.78,3565.39,2026-06-26,21:32,Credit card,3395.61,4.7619,169.78,4.2,2026-06
+INV0070,C,Guntur,Normal,Male,Food and Beverages,143.97,7,50.39,1058.18,2026-04-05,13:37,E-wallet,1007.79,4.7619,50.39,7.3,2026-04
+INV0071,A,Vijayawada,Normal,Female,Food and Beverages,365.8,10,182.9,3840.9,2026-03-26,17:45,Cash,3658.0,4.7619,182.9,9.7,2026-03
+INV0072,A,Vijayawada,Member,Male,Fashion,111.54,1,5.58,117.12,2026-04-02,16:38,Credit card,111.54,4.7619,5.58,7.0,2026-04
+INV0073,B,Eluru,Normal,Female,Health and Beauty,388.44,2,38.84,815.72,2026-05-13,19:56,Cash,776.88,4.7619,38.84,4.8,2026-05
+INV0074,C,Guntur,Member,Male,Fashion,216.06,5,54.02,1134.32,2026-03-16,11:38,Credit card,1080.3,4.7619,54.02,7.7,2026-03
+INV0075,B,Eluru,Normal,Male,Electronics,181.79,2,18.18,381.76,2026-06-28,10:51,Cash,363.58,4.7619,18.18,7.1,2026-06
+INV0076,C,Guntur,Normal,Female,Food and Beverages,204.31,7,71.51,1501.68,2026-05-13,21:03,Credit card,1430.17,4.7619,71.51,9.6,2026-05
+INV0077,B,Eluru,Normal,Female,Fashion,386.77,4,77.35,1624.43,2026-01-06,13:01,Cash,1547.08,4.7619,77.35,5.3,2026-01
+INV0078,C,Guntur,Member,Female,Electronics,127.67,3,19.15,402.16,2026-04-28,16:03,Cash,383.01,4.7619,19.15,9.4,2026-04
+INV0079,C,Guntur,Member,Male,Electronics,262.47,2,26.25,551.19,2026-05-27,13:04,Credit card,524.94,4.7619,26.25,5.7,2026-05
+INV0080,A,Vijayawada,Member,Female,Food and Beverages,25.58,6,7.67,161.15,2026-01-12,18:45,Credit card,153.48,4.7619,7.67,4.8,2026-01
+INV0081,B,Eluru,Normal,Female,Food and Beverages,348.29,9,156.73,3291.34,2026-02-25,19:47,Cash,3134.61,4.7619,156.73,4.0,2026-02
+INV0082,A,Vijayawada,Member,Male,Health and Beauty,51.41,3,7.71,161.94,2026-01-14,18:27,E-wallet,154.23,4.7619,7.71,7.2,2026-01
+INV0083,B,Eluru,Member,Female,Electronics,376.26,8,150.5,3160.58,2026-04-21,15:45,E-wallet,3010.08,4.7619,150.5,7.2,2026-04
+INV0084,A,Vijayawada,Member,Female,Food and Beverages,434.94,6,130.48,2740.12,2026-04-29,13:27,Credit card,2609.64,4.7619,130.48,7.4,2026-04
+INV0085,A,Vijayawada,Normal,Male,Food and Beverages,113.61,10,56.8,1192.9,2026-05-25,21:19,Cash,1136.1,4.7619,56.8,8.1,2026-05
+INV0086,C,Guntur,Member,Male,Health and Beauty,327.92,2,32.79,688.63,2026-02-03,16:39,Cash,655.84,4.7619,32.79,7.4,2026-02
+INV0087,B,Eluru,Normal,Male,Fashion,149.05,6,44.72,939.02,2026-02-28,21:05,Cash,894.3,4.7619,44.72,9.6,2026-02
+INV0088,A,Vijayawada,Normal,Female,Home and Lifestyle,59.87,6,17.96,377.18,2026-04-04,19:29,E-wallet,359.22,4.7619,17.96,4.3,2026-04
+INV0089,A,Vijayawada,Member,Male,Sports and Travel,49.31,3,7.4,155.33,2026-02-05,16:30,Credit card,147.93,4.7619,7.4,6.4,2026-02
+INV0090,C,Guntur,Normal,Female,Health and Beauty,434.1,6,130.23,2734.83,2026-06-28,17:01,E-wallet,2604.6,4.7619,130.23,7.2,2026-06
+INV0091,B,Eluru,Normal,Male,Health and Beauty,147.19,5,36.8,772.75,2026-03-09,11:19,Cash,735.95,4.7619,36.8,8.4,2026-03
+INV0092,C,Guntur,Member,Male,Electronics,356.54,6,106.96,2246.2,2026-04-10,21:42,E-wallet,2139.24,4.7619,106.96,4.3,2026-04
+INV0093,B,Eluru,Member,Male,Home and Lifestyle,232.59,5,58.15,1221.1,2026-05-10,21:39,Credit card,1162.95,4.7619,58.15,4.5,2026-05
+INV0094,C,Guntur,Member,Female,Health and Beauty,343.94,1,17.2,361.14,2026-06-12,09:04,Credit card,343.94,4.7619,17.2,8.5,2026-06
+INV0095,B,Eluru,Member,Female,Fashion,70.91,8,28.36,595.64,2026-03-17,11:34,Cash,567.28,4.7619,28.36,8.4,2026-03
+INV0096,B,Eluru,Member,Female,Sports and Travel,33.57,8,13.43,281.99,2026-01-14,20:29,E-wallet,268.56,4.7619,13.43,5.0,2026-01
+INV0097,A,Vijayawada,Normal,Male,Food and Beverages,125.49,10,62.75,1317.65,2026-02-11,17:17,E-wallet,1254.9,4.7619,62.75,8.3,2026-02
+INV0098,C,Guntur,Member,Female,Food and Beverages,315.81,1,15.79,331.6,2026-06-02,09:32,E-wallet,315.81,4.7619,15.79,6.3,2026-06
+INV0099,B,Eluru,Member,Female,Electronics,42.64,8,17.06,358.18,2026-05-14,11:06,E-wallet,341.12,4.7619,17.06,6.0,2026-05
+INV0100,C,Guntur,Normal,Male,Electronics,440.53,1,22.03,462.56,2026-06-13,21:37,Cash,440.53,4.7619,22.03,5.9,2026-06
+INV0101,A,Vijayawada,Normal,Male,Health and Beauty,391.5,1,19.58,411.08,2026-03-07,18:04,E-wallet,391.5,4.7619,19.58,8.5,2026-03
+INV0102,B,Eluru,Member,Male,Home and Lifestyle,412.42,4,82.48,1732.16,2026-01-15,21:07,Cash,1649.68,4.7619,82.48,6.9,2026-01
+INV0103,A,Vijayawada,Member,Male,Home and Lifestyle,362.82,3,54.42,1142.88,2026-01-26,19:26,Cash,1088.46,4.7619,54.42,9.0,2026-01
+INV0104,B,Eluru,Normal,Male,Fashion,455.14,6,136.54,2867.38,2026-02-15,19:11,Credit card,2730.84,4.7619,136.54,7.5,2026-02
+INV0105,B,Eluru,Member,Male,Home and Lifestyle,59.39,1,2.97,62.36,2026-06-20,20:43,Cash,59.39,4.7619,2.97,9.5,2026-06
+INV0106,C,Guntur,Member,Male,Electronics,84.74,10,42.37,889.77,2026-01-29,16:40,Credit card,847.4,4.7619,42.37,9.5,2026-01
+INV0107,A,Vijayawada,Normal,Male,Home and Lifestyle,65.49,5,16.37,343.82,2026-02-26,09:53,E-wallet,327.45,4.7619,16.37,5.4,2026-02
+INV0108,C,Guntur,Member,Female,Fashion,205.51,9,92.48,1942.07,2026-06-29,17:52,Credit card,1849.59,4.7619,92.48,6.0,2026-06
+INV0109,C,Guntur,Member,Male,Fashion,213.11,10,106.56,2237.66,2026-05-15,10:26,Credit card,2131.1,4.7619,106.56,9.5,2026-05
+INV0110,C,Guntur,Normal,Male,Food and Beverages,26.09,3,3.91,82.18,2026-06-29,14:52,Cash,78.27,4.7619,3.91,6.2,2026-06
+INV0111,C,Guntur,Normal,Male,Sports and Travel,146.02,10,73.01,1533.21,2026-02-18,15:16,Cash,1460.2,4.7619,73.01,4.9,2026-02
+INV0112,B,Eluru,Member,Female,Food and Beverages,431.71,8,172.68,3626.36,2026-05-21,15:50,E-wallet,3453.68,4.7619,172.68,8.8,2026-05
+INV0113,B,Eluru,Member,Female,Health and Beauty,110.52,1,5.53,116.05,2026-05-24,16:18,Credit card,110.52,4.7619,5.53,5.8,2026-05
+INV0114,C,Guntur,Normal,Male,Food and Beverages,232.11,2,23.21,487.43,2026-04-24,14:50,E-wallet,464.22,4.7619,23.21,4.6,2026-04
+INV0115,A,Vijayawada,Normal,Male,Fashion,47.0,3,7.05,148.05,2026-04-20,10:59,Cash,141.0,4.7619,7.05,4.2,2026-04
+INV0116,B,Eluru,Member,Female,Electronics,434.83,8,173.93,3652.57,2026-03-13,14:56,E-wallet,3478.64,4.7619,173.93,7.4,2026-03
+INV0117,C,Guntur,Normal,Female,Health and Beauty,329.85,8,131.94,2770.74,2026-02-01,16:45,E-wallet,2638.8,4.7619,131.94,9.8,2026-02
+INV0118,A,Vijayawada,Normal,Male,Fashion,79.13,7,27.7,581.61,2026-01-07,09:22,Cash,553.91,4.7619,27.7,4.2,2026-01
+INV0119,A,Vijayawada,Normal,Female,Sports and Travel,439.46,2,43.95,922.87,2026-05-28,19:41,E-wallet,878.92,4.7619,43.95,6.3,2026-05
+INV0120,C,Guntur,Member,Female,Health and Beauty,26.77,4,5.35,112.43,2026-05-17,10:52,E-wallet,107.08,4.7619,5.35,9.7,2026-05
+INV0121,B,Eluru,Normal,Male,Electronics,392.08,1,19.6,411.68,2026-05-08,09:49,E-wallet,392.08,4.7619,19.6,7.1,2026-05
+INV0122,A,Vijayawada,Member,Female,Health and Beauty,275.4,9,123.93,2602.53,2026-01-22,19:45,Credit card,2478.6,4.7619,123.93,7.2,2026-01
+INV0123,A,Vijayawada,Member,Male,Fashion,348.7,5,87.18,1830.68,2026-05-08,13:41,Cash,1743.5,4.7619,87.18,5.6,2026-05
+INV0124,A,Vijayawada,Normal,Male,Sports and Travel,208.57,6,62.57,1313.99,2026-04-16,14:20,E-wallet,1251.42,4.7619,62.57,9.4,2026-04
+INV0125,B,Eluru,Normal,Female,Food and Beverages,368.77,2,36.88,774.42,2026-02-22,15:09,Cash,737.54,4.7619,36.88,9.0,2026-02
+INV0126,A,Vijayawada,Normal,Male,Fashion,197.74,10,98.87,2076.27,2026-02-23,19:00,E-wallet,1977.4,4.7619,98.87,4.5,2026-02
+INV0127,C,Guntur,Member,Male,Electronics,130.22,5,32.55,683.65,2026-06-13,09:58,E-wallet,651.1,4.7619,32.55,7.7,2026-06
+INV0128,B,Eluru,Normal,Male,Sports and Travel,243.26,8,97.3,2043.38,2026-02-25,09:57,E-wallet,1946.08,4.7619,97.3,5.6,2026-02
+INV0129,C,Guntur,Normal,Female,Sports and Travel,422.35,1,21.12,443.47,2026-06-03,10:52,Cash,422.35,4.7619,21.12,4.5,2026-06
+INV0130,A,Vijayawada,Normal,Female,Electronics,212.27,8,84.91,1783.07,2026-05-11,10:36,E-wallet,1698.16,4.7619,84.91,5.6,2026-05
+INV0131,B,Eluru,Normal,Female,Electronics,60.52,5,15.13,317.73,2026-02-18,21:16,Credit card,302.6,4.7619,15.13,8.1,2026-02
+INV0132,A,Vijayawada,Member,Male,Sports and Travel,100.72,8,40.29,846.05,2026-03-22,15:36,Credit card,805.76,4.7619,40.29,7.8,2026-03
+INV0133,A,Vijayawada,Member,Female,Fashion,452.65,10,226.33,4752.83,2026-02-16,18:15,E-wallet,4526.5,4.7619,226.33,10.0,2026-02
+INV0134,B,Eluru,Member,Male,Sports and Travel,288.29,10,144.15,3027.05,2026-01-07,17:50,Credit card,2882.9,4.7619,144.15,6.5,2026-01
+INV0135,A,Vijayawada,Member,Female,Fashion,242.36,4,48.47,1017.91,2026-04-13,09:13,E-wallet,969.44,4.7619,48.47,6.2,2026-04
+INV0136,A,Vijayawada,Member,Male,Fashion,47.71,5,11.93,250.48,2026-04-18,15:14,Cash,238.55,4.7619,11.93,7.2,2026-04
+INV0137,B,Eluru,Member,Male,Sports and Travel,166.19,2,16.62,349.0,2026-06-19,20:01,E-wallet,332.38,4.7619,16.62,6.8,2026-06
+INV0138,B,Eluru,Member,Female,Fashion,20.42,7,7.15,150.09,2026-06-09,11:58,E-wallet,142.94,4.7619,7.15,4.1,2026-06
+INV0139,A,Vijayawada,Normal,Female,Home and Lifestyle,385.92,5,96.48,2026.08,2026-05-01,18:29,Cash,1929.6,4.7619,96.48,6.0,2026-05
+INV0140,A,Vijayawada,Member,Female,Health and Beauty,368.81,1,18.44,387.25,2026-04-30,10:03,Credit card,368.81,4.7619,18.44,5.4,2026-04
+INV0141,A,Vijayawada,Normal,Female,Food and Beverages,145.86,5,36.46,765.76,2026-05-23,09:56,E-wallet,729.3,4.7619,36.46,9.7,2026-05
+INV0142,A,Vijayawada,Member,Male,Health and Beauty,136.9,6,41.07,862.47,2026-03-29,19:12,Credit card,821.4,4.7619,41.07,5.0,2026-03
+INV0143,C,Guntur,Member,Female,Sports and Travel,206.77,6,62.03,1302.65,2026-04-20,18:42,Credit card,1240.62,4.7619,62.03,6.3,2026-04
+INV0144,A,Vijayawada,Normal,Male,Sports and Travel,101.35,3,15.2,319.25,2026-01-05,14:46,E-wallet,304.05,4.7619,15.2,9.3,2026-01
+INV0145,C,Guntur,Member,Female,Fashion,302.66,1,15.13,317.79,2026-06-12,10:17,Credit card,302.66,4.7619,15.13,10.0,2026-06
+INV0146,C,Guntur,Member,Male,Sports and Travel,409.76,6,122.93,2581.49,2026-03-30,17:03,Credit card,2458.56,4.7619,122.93,9.2,2026-03
+INV0147,C,Guntur,Member,Male,Sports and Travel,439.96,3,65.99,1385.87,2026-05-17,11:24,Credit card,1319.88,4.7619,65.99,9.2,2026-05
+INV0148,A,Vijayawada,Member,Female,Electronics,171.24,9,77.06,1618.22,2026-05-04,14:07,E-wallet,1541.16,4.7619,77.06,8.3,2026-05
+INV0149,B,Eluru,Normal,Male,Sports and Travel,270.98,5,67.75,1422.65,2026-01-28,13:12,Cash,1354.9,4.7619,67.75,4.4,2026-01
+INV0150,A,Vijayawada,Normal,Female,Fashion,245.49,3,36.82,773.29,2026-02-09,19:12,Cash,736.47,4.7619,36.82,8.4,2026-02
+INV0151,C,Guntur,Member,Female,Food and Beverages,435.4,1,21.77,457.17,2026-01-13,19:44,Cash,435.4,4.7619,21.77,9.6,2026-01
+INV0152,C,Guntur,Member,Female,Sports and Travel,352.51,7,123.38,2590.95,2026-02-27,17:50,E-wallet,2467.57,4.7619,123.38,9.0,2026-02
+INV0153,B,Eluru,Normal,Female,Fashion,411.77,5,102.94,2161.79,2026-04-10,10:13,Cash,2058.85,4.7619,102.94,7.0,2026-04
+INV0154,C,Guntur,Member,Female,Fashion,104.64,1,5.23,109.87,2026-03-29,21:34,Credit card,104.64,4.7619,5.23,5.7,2026-03
+INV0155,C,Guntur,Member,Male,Home and Lifestyle,275.22,2,27.52,577.96,2026-03-20,13:28,Credit card,550.44,4.7619,27.52,9.6,2026-03
+INV0156,B,Eluru,Normal,Male,Food and Beverages,474.18,1,23.71,497.89,2026-05-18,14:00,Credit card,474.18,4.7619,23.71,7.7,2026-05
+INV0157,C,Guntur,Member,Female,Home and Lifestyle,427.68,4,85.54,1796.26,2026-05-05,20:06,Cash,1710.72,4.7619,85.54,4.1,2026-05
+INV0158,B,Eluru,Member,Male,Fashion,192.2,3,28.83,605.43,2026-06-23,10:28,Cash,576.6,4.7619,28.83,4.6,2026-06
+INV0159,A,Vijayawada,Member,Female,Electronics,90.18,7,31.56,662.82,2026-04-26,10:46,Credit card,631.26,4.7619,31.56,5.4,2026-04
+INV0160,C,Guntur,Normal,Male,Home and Lifestyle,143.9,1,7.2,151.1,2026-01-21,13:58,Credit card,143.9,4.7619,7.2,8.6,2026-01
+INV0161,A,Vijayawada,Normal,Male,Health and Beauty,492.15,1,24.61,516.76,2026-01-15,10:34,Cash,492.15,4.7619,24.61,7.9,2026-01
+INV0162,B,Eluru,Normal,Male,Food and Beverages,433.54,8,173.42,3641.74,2026-05-25,21:52,E-wallet,3468.32,4.7619,173.42,6.7,2026-05
+INV0163,B,Eluru,Member,Male,Home and Lifestyle,382.9,3,57.44,1206.14,2026-01-24,20:57,E-wallet,1148.7,4.7619,57.44,5.1,2026-01
+INV0164,C,Guntur,Member,Male,Home and Lifestyle,245.95,7,86.08,1807.73,2026-03-25,12:08,Credit card,1721.65,4.7619,86.08,5.4,2026-03
+INV0165,C,Guntur,Member,Male,Electronics,329.24,5,82.31,1728.51,2026-03-05,21:16,Cash,1646.2,4.7619,82.31,4.4,2026-03
+INV0166,B,Eluru,Normal,Female,Sports and Travel,245.17,6,73.55,1544.57,2026-02-02,20:37,Cash,1471.02,4.7619,73.55,4.2,2026-02
+INV0167,B,Eluru,Member,Male,Food and Beverages,377.09,9,169.69,3563.5,2026-02-15,14:21,Cash,3393.81,4.7619,169.69,7.4,2026-02
+INV0168,B,Eluru,Member,Female,Food and Beverages,169.97,2,17.0,356.94,2026-06-07,09:12,Credit card,339.94,4.7619,17.0,6.4,2026-06
+INV0169,B,Eluru,Normal,Male,Fashion,488.96,10,244.48,5134.08,2026-05-23,10:41,E-wallet,4889.6,4.7619,244.48,8.0,2026-05
+INV0170,C,Guntur,Member,Male,Food and Beverages,70.87,6,21.26,446.48,2026-04-13,17:49,Credit card,425.22,4.7619,21.26,7.8,2026-04
+INV0171,B,Eluru,Member,Male,Home and Lifestyle,310.01,7,108.5,2278.57,2026-05-14,18:21,Credit card,2170.07,4.7619,108.5,6.9,2026-05
+INV0172,C,Guntur,Normal,Female,Fashion,267.94,10,133.97,2813.37,2026-01-12,15:11,Cash,2679.4,4.7619,133.97,6.9,2026-01
+INV0173,C,Guntur,Normal,Male,Sports and Travel,117.41,7,41.09,862.96,2026-05-16,21:54,Cash,821.87,4.7619,41.09,8.0,2026-05
+INV0174,C,Guntur,Normal,Female,Health and Beauty,89.22,6,26.77,562.09,2026-02-06,16:40,E-wallet,535.32,4.7619,26.77,7.9,2026-02
+INV0175,B,Eluru,Member,Female,Food and Beverages,207.6,6,62.28,1307.88,2026-05-15,20:48,Credit card,1245.6,4.7619,62.28,9.8,2026-05
+INV0176,B,Eluru,Member,Male,Home and Lifestyle,373.93,4,74.79,1570.51,2026-04-18,12:59,Credit card,1495.72,4.7619,74.79,9.2,2026-04
+INV0177,A,Vijayawada,Normal,Male,Home and Lifestyle,224.92,5,56.23,1180.83,2026-03-07,10:35,Credit card,1124.6,4.7619,56.23,7.9,2026-03
+INV0178,C,Guntur,Member,Male,Electronics,300.25,6,90.08,1891.58,2026-01-18,16:20,E-wallet,1801.5,4.7619,90.08,5.4,2026-01
+INV0179,B,Eluru,Normal,Male,Health and Beauty,360.75,7,126.26,2651.51,2026-03-19,10:54,Cash,2525.25,4.7619,126.26,9.1,2026-03
+INV0180,A,Vijayawada,Normal,Female,Health and Beauty,224.21,6,67.26,1412.52,2026-03-25,10:38,Credit card,1345.26,4.7619,67.26,7.9,2026-03
+INV0181,A,Vijayawada,Member,Female,Sports and Travel,485.01,2,48.5,1018.52,2026-06-17,20:55,Cash,970.02,4.7619,48.5,5.4,2026-06
+INV0182,C,Guntur,Normal,Male,Fashion,125.66,3,18.85,395.83,2026-04-03,18:11,Credit card,376.98,4.7619,18.85,4.9,2026-04
+INV0183,A,Vijayawada,Member,Male,Health and Beauty,131.87,1,6.59,138.46,2026-01-28,17:42,Cash,131.87,4.7619,6.59,6.1,2026-01
+INV0184,A,Vijayawada,Normal,Male,Home and Lifestyle,393.08,8,157.23,3301.87,2026-04-21,14:43,E-wallet,3144.64,4.7619,157.23,4.7,2026-04
+INV0185,B,Eluru,Member,Female,Home and Lifestyle,493.48,9,222.07,4663.39,2026-01-26,21:00,E-wallet,4441.32,4.7619,222.07,5.3,2026-01
+INV0186,A,Vijayawada,Member,Female,Electronics,467.6,5,116.9,2454.9,2026-01-12,18:19,Cash,2338.0,4.7619,116.9,6.9,2026-01
+INV0187,C,Guntur,Member,Male,Sports and Travel,12.42,2,1.24,26.08,2026-02-08,16:46,E-wallet,24.84,4.7619,1.24,6.9,2026-02
+INV0188,B,Eluru,Normal,Male,Fashion,78.43,4,15.69,329.41,2026-05-04,15:07,Credit card,313.72,4.7619,15.69,5.1,2026-05
+INV0189,C,Guntur,Member,Female,Health and Beauty,339.58,6,101.87,2139.35,2026-06-24,10:00,E-wallet,2037.48,4.7619,101.87,9.9,2026-06
+INV0190,C,Guntur,Normal,Female,Fashion,344.79,2,34.48,724.06,2026-05-16,16:48,E-wallet,689.58,4.7619,34.48,9.6,2026-05
+INV0191,B,Eluru,Member,Female,Health and Beauty,460.15,1,23.01,483.16,2026-02-22,13:40,Credit card,460.15,4.7619,23.01,6.1,2026-02
+INV0192,B,Eluru,Member,Female,Food and Beverages,499.71,6,149.91,3148.17,2026-06-18,17:47,Cash,2998.26,4.7619,149.91,8.7,2026-06
+INV0193,A,Vijayawada,Normal,Female,Health and Beauty,151.46,4,30.29,636.13,2026-05-12,14:18,Credit card,605.84,4.7619,30.29,9.4,2026-05
+INV0194,A,Vijayawada,Member,Female,Food and Beverages,400.93,3,60.14,1262.93,2026-03-29,14:06,Cash,1202.79,4.7619,60.14,6.0,2026-03
+INV0195,A,Vijayawada,Member,Female,Electronics,189.57,7,66.35,1393.34,2026-03-01,21:24,Cash,1326.99,4.7619,66.35,5.4,2026-03
+INV0196,A,Vijayawada,Normal,Female,Electronics,227.77,6,68.33,1434.95,2026-04-20,18:01,Credit card,1366.62,4.7619,68.33,7.0,2026-04
+INV0197,A,Vijayawada,Normal,Male,Sports and Travel,433.03,2,43.3,909.36,2026-06-03,17:11,Cash,866.06,4.7619,43.3,6.4,2026-06
+INV0198,A,Vijayawada,Member,Female,Health and Beauty,130.57,4,26.11,548.39,2026-02-15,10:43,E-wallet,522.28,4.7619,26.11,7.1,2026-02
+INV0199,A,Vijayawada,Normal,Female,Sports and Travel,105.93,7,37.08,778.59,2026-05-04,17:35,E-wallet,741.51,4.7619,37.08,6.3,2026-05
+INV0200,A,Vijayawada,Normal,Male,Sports and Travel,244.8,3,36.72,771.12,2026-04-27,12:45,E-wallet,734.4,4.7619,36.72,9.6,2026-04
+INV0201,C,Guntur,Normal,Male,Fashion,294.66,10,147.33,3093.93,2026-01-02,09:12,Credit card,2946.6,4.7619,147.33,4.7,2026-01
+INV0202,C,Guntur,Member,Female,Food and Beverages,70.38,10,35.19,738.99,2026-06-19,21:41,Credit card,703.8,4.7619,35.19,8.8,2026-06
+INV0203,A,Vijayawada,Member,Female,Sports and Travel,193.02,10,96.51,2026.71,2026-04-29,14:53,Cash,1930.2,4.7619,96.51,9.3,2026-04
+INV0204,A,Vijayawada,Normal,Male,Food and Beverages,398.93,10,199.47,4188.77,2026-05-05,18:07,Cash,3989.3,4.7619,199.47,5.4,2026-05
+INV0205,A,Vijayawada,Member,Male,Home and Lifestyle,158.01,8,63.2,1327.28,2026-06-16,18:24,Credit card,1264.08,4.7619,63.2,8.6,2026-06
+INV0206,B,Eluru,Member,Female,Food and Beverages,231.37,2,23.14,485.88,2026-04-18,10:32,E-wallet,462.74,4.7619,23.14,7.2,2026-04
+INV0207,B,Eluru,Normal,Female,Electronics,21.58,3,3.24,67.98,2026-05-18,17:13,Cash,64.74,4.7619,3.24,7.6,2026-05
+INV0208,B,Eluru,Member,Female,Fashion,79.47,3,11.92,250.33,2026-03-08,18:53,Cash,238.41,4.7619,11.92,8.3,2026-03
+INV0209,A,Vijayawada,Normal,Male,Electronics,17.75,8,7.1,149.1,2026-03-09,18:37,Credit card,142.0,4.7619,7.1,9.4,2026-03
+INV0210,A,Vijayawada,Member,Female,Home and Lifestyle,48.92,8,19.57,410.93,2026-05-11,17:07,Cash,391.36,4.7619,19.57,5.4,2026-05
+INV0211,A,Vijayawada,Normal,Male,Home and Lifestyle,312.41,1,15.62,328.03,2026-01-05,20:26,Cash,312.41,4.7619,15.62,5.6,2026-01
+INV0212,B,Eluru,Member,Male,Health and Beauty,343.26,10,171.63,3604.23,2026-05-10,15:43,Credit card,3432.6,4.7619,171.63,6.2,2026-05
+INV0213,C,Guntur,Normal,Male,Home and Lifestyle,368.02,4,73.6,1545.68,2026-02-05,13:12,Cash,1472.08,4.7619,73.6,8.1,2026-02
+INV0214,A,Vijayawada,Normal,Male,Food and Beverages,93.53,10,46.77,982.07,2026-02-24,20:16,E-wallet,935.3,4.7619,46.77,9.6,2026-02
+INV0215,A,Vijayawada,Normal,Male,Sports and Travel,68.72,3,10.31,216.47,2026-04-14,16:43,Cash,206.16,4.7619,10.31,9.1,2026-04
+INV0216,A,Vijayawada,Normal,Male,Food and Beverages,55.54,6,16.66,349.9,2026-01-16,20:37,Credit card,333.24,4.7619,16.66,4.4,2026-01
+INV0217,A,Vijayawada,Member,Female,Fashion,121.41,2,12.14,254.96,2026-03-16,11:51,Credit card,242.82,4.7619,12.14,6.7,2026-03
+INV0218,B,Eluru,Normal,Female,Health and Beauty,262.68,3,39.4,827.44,2026-03-01,13:51,Credit card,788.04,4.7619,39.4,7.0,2026-03
+INV0219,A,Vijayawada,Member,Female,Health and Beauty,67.02,2,6.7,140.74,2026-06-07,14:02,E-wallet,134.04,4.7619,6.7,5.8,2026-06
+INV0220,A,Vijayawada,Normal,Female,Fashion,168.04,3,25.21,529.33,2026-06-12,10:13,Credit card,504.12,4.7619,25.21,7.8,2026-06
+INV0221,A,Vijayawada,Member,Male,Health and Beauty,291.83,6,87.55,1838.53,2026-03-06,14:45,Cash,1750.98,4.7619,87.55,5.9,2026-03
+INV0222,C,Guntur,Member,Female,Fashion,205.34,9,92.4,1940.46,2026-05-16,13:33,Cash,1848.06,4.7619,92.4,5.4,2026-05
+INV0223,A,Vijayawada,Normal,Female,Home and Lifestyle,279.27,4,55.85,1172.93,2026-05-14,21:42,Credit card,1117.08,4.7619,55.85,7.6,2026-05
+INV0224,C,Guntur,Member,Female,Fashion,84.49,3,12.67,266.14,2026-01-10,17:01,Credit card,253.47,4.7619,12.67,10.0,2026-01
+INV0225,A,Vijayawada,Member,Female,Food and Beverages,313.55,9,141.1,2963.05,2026-04-09,13:08,Credit card,2821.95,4.7619,141.1,5.6,2026-04
+INV0226,C,Guntur,Normal,Male,Food and Beverages,349.16,1,17.46,366.62,2026-04-11,15:59,Cash,349.16,4.7619,17.46,7.7,2026-04
+INV0227,B,Eluru,Normal,Female,Health and Beauty,218.78,5,54.7,1148.6,2026-01-07,19:27,Credit card,1093.9,4.7619,54.7,9.0,2026-01
+INV0228,A,Vijayawada,Normal,Female,Fashion,199.67,5,49.92,1048.27,2026-03-03,19:20,Credit card,998.35,4.7619,49.92,8.7,2026-03
+INV0229,A,Vijayawada,Normal,Female,Sports and Travel,382.54,10,191.27,4016.67,2026-03-06,21:20,Credit card,3825.4,4.7619,191.27,5.4,2026-03
+INV0230,A,Vijayawada,Member,Male,Home and Lifestyle,107.44,5,26.86,564.06,2026-05-19,13:51,E-wallet,537.2,4.7619,26.86,4.9,2026-05
+INV0231,B,Eluru,Normal,Male,Fashion,83.52,4,16.7,350.78,2026-06-29,21:37,Credit card,334.08,4.7619,16.7,8.7,2026-06
+INV0232,A,Vijayawada,Normal,Female,Food and Beverages,75.24,1,3.76,79.0,2026-05-09,10:59,Cash,75.24,4.7619,3.76,5.7,2026-05
+INV0233,B,Eluru,Member,Male,Electronics,28.83,8,11.53,242.17,2026-02-03,16:58,Credit card,230.64,4.7619,11.53,7.8,2026-02
+INV0234,C,Guntur,Normal,Female,Electronics,445.8,7,156.03,3276.63,2026-03-10,20:00,E-wallet,3120.6,4.7619,156.03,8.1,2026-03
+INV0235,A,Vijayawada,Member,Female,Sports and Travel,28.63,7,10.02,210.43,2026-06-28,16:34,Cash,200.41,4.7619,10.02,9.7,2026-06
+INV0236,A,Vijayawada,Member,Male,Electronics,199.92,4,39.98,839.66,2026-05-15,11:27,E-wallet,799.68,4.7619,39.98,5.0,2026-05
+INV0237,A,Vijayawada,Normal,Male,Fashion,279.31,6,83.79,1759.65,2026-02-07,20:16,E-wallet,1675.86,4.7619,83.79,8.7,2026-02
+INV0238,A,Vijayawada,Member,Female,Home and Lifestyle,488.24,2,48.82,1025.3,2026-05-06,12:13,Cash,976.48,4.7619,48.82,7.9,2026-05
+INV0239,B,Eluru,Normal,Female,Home and Lifestyle,244.35,2,24.44,513.14,2026-05-20,19:39,Credit card,488.7,4.7619,24.44,7.6,2026-05
+INV0240,A,Vijayawada,Member,Male,Food and Beverages,460.95,2,46.09,967.99,2026-06-17,10:54,Cash,921.9,4.7619,46.09,6.2,2026-06
+INV0241,C,Guntur,Member,Male,Health and Beauty,279.55,10,139.78,2935.28,2026-06-07,12:20,E-wallet,2795.5,4.7619,139.78,9.3,2026-06
+INV0242,A,Vijayawada,Member,Female,Home and Lifestyle,150.09,7,52.53,1103.16,2026-06-24,10:20,Cash,1050.63,4.7619,52.53,5.3,2026-06
+INV0243,B,Eluru,Normal,Female,Home and Lifestyle,422.58,8,169.03,3549.67,2026-03-27,14:42,Cash,3380.64,4.7619,169.03,9.6,2026-03
+INV0244,A,Vijayawada,Member,Female,Home and Lifestyle,366.69,2,36.67,770.05,2026-01-27,10:30,E-wallet,733.38,4.7619,36.67,7.0,2026-01
+INV0245,A,Vijayawada,Member,Female,Electronics,212.57,5,53.14,1115.99,2026-04-28,11:22,Cash,1062.85,4.7619,53.14,4.6,2026-04
+INV0246,C,Guntur,Member,Male,Fashion,439.8,5,109.95,2308.95,2026-05-24,16:00,Cash,2199.0,4.7619,109.95,9.3,2026-05
+INV0247,C,Guntur,Normal,Female,Food and Beverages,206.73,10,103.37,2170.67,2026-01-10,13:45,E-wallet,2067.3,4.7619,103.37,7.7,2026-01
+INV0248,B,Eluru,Normal,Male,Health and Beauty,184.14,9,82.86,1740.12,2026-03-31,18:53,Cash,1657.26,4.7619,82.86,4.1,2026-03
+INV0249,A,Vijayawada,Normal,Female,Electronics,479.46,9,215.76,4530.9,2026-03-11,16:18,Cash,4315.14,4.7619,215.76,4.7,2026-03
+INV0250,C,Guntur,Normal,Male,Health and Beauty,229.82,4,45.96,965.24,2026-06-03,13:37,Cash,919.28,4.7619,45.96,4.0,2026-06
+INV0251,C,Guntur,Normal,Male,Home and Lifestyle,11.58,6,3.47,72.95,2026-02-26,21:19,Cash,69.48,4.7619,3.47,7.5,2026-02
+INV0252,A,Vijayawada,Member,Male,Fashion,324.74,8,129.9,2727.82,2026-02-24,12:03,Credit card,2597.92,4.7619,129.9,6.9,2026-02
+INV0253,B,Eluru,Member,Female,Health and Beauty,404.44,3,60.67,1273.99,2026-05-30,16:44,Credit card,1213.32,4.7619,60.67,9.9,2026-05
+INV0254,A,Vijayawada,Normal,Female,Home and Lifestyle,396.42,3,59.46,1248.72,2026-04-04,15:48,E-wallet,1189.26,4.7619,59.46,5.4,2026-04
+INV0255,C,Guntur,Normal,Male,Sports and Travel,118.1,9,53.15,1116.05,2026-06-10,09:05,E-wallet,1062.9,4.7619,53.15,4.7,2026-06
+INV0256,B,Eluru,Member,Male,Sports and Travel,495.65,7,173.48,3643.03,2026-03-02,18:49,E-wallet,3469.55,4.7619,173.48,4.2,2026-03
+INV0257,A,Vijayawada,Member,Male,Food and Beverages,297.05,6,89.12,1871.42,2026-04-19,11:52,E-wallet,1782.3,4.7619,89.12,5.6,2026-04
+INV0258,B,Eluru,Member,Male,Sports and Travel,120.52,5,30.13,632.73,2026-02-18,13:09,Cash,602.6,4.7619,30.13,8.2,2026-02
+INV0259,B,Eluru,Member,Male,Electronics,49.49,7,17.32,363.75,2026-05-09,16:56,Credit card,346.43,4.7619,17.32,4.3,2026-05
+INV0260,B,Eluru,Member,Male,Food and Beverages,309.01,9,139.05,2920.14,2026-02-05,13:29,Credit card,2781.09,4.7619,139.05,5.7,2026-02
+INV0261,C,Guntur,Normal,Male,Health and Beauty,131.02,8,52.41,1100.57,2026-04-16,17:12,Credit card,1048.16,4.7619,52.41,4.4,2026-04
+INV0262,A,Vijayawada,Normal,Male,Electronics,428.01,4,85.6,1797.64,2026-01-21,12:49,Cash,1712.04,4.7619,85.6,8.6,2026-01
+INV0263,B,Eluru,Normal,Male,Electronics,450.92,2,45.09,946.93,2026-05-28,16:14,E-wallet,901.84,4.7619,45.09,6.4,2026-05
+INV0264,B,Eluru,Member,Male,Sports and Travel,215.21,9,96.84,2033.73,2026-03-23,13:02,E-wallet,1936.89,4.7619,96.84,5.2,2026-03
+INV0265,A,Vijayawada,Member,Male,Home and Lifestyle,237.33,9,106.8,2242.77,2026-06-18,09:49,Cash,2135.97,4.7619,106.8,5.4,2026-06
+INV0266,B,Eluru,Member,Female,Food and Beverages,53.53,6,16.06,337.24,2026-06-01,21:33,Credit card,321.18,4.7619,16.06,7.3,2026-06
+INV0267,C,Guntur,Normal,Male,Health and Beauty,356.84,1,17.84,374.68,2026-04-08,09:09,Cash,356.84,4.7619,17.84,4.8,2026-04
+INV0268,B,Eluru,Normal,Male,Electronics,426.49,2,42.65,895.63,2026-05-05,15:21,E-wallet,852.98,4.7619,42.65,7.1,2026-05
+INV0269,C,Guntur,Member,Female,Sports and Travel,235.03,3,35.25,740.34,2026-01-20,18:03,Credit card,705.09,4.7619,35.25,8.5,2026-01
+INV0270,C,Guntur,Member,Male,Home and Lifestyle,110.39,5,27.6,579.55,2026-04-02,19:40,Credit card,551.95,4.7619,27.6,8.5,2026-04
+INV0271,A,Vijayawada,Normal,Male,Electronics,23.31,9,10.49,220.28,2026-02-13,09:41,E-wallet,209.79,4.7619,10.49,4.6,2026-02
+INV0272,C,Guntur,Member,Female,Sports and Travel,412.83,2,41.28,866.94,2026-02-20,19:55,Credit card,825.66,4.7619,41.28,4.6,2026-02
+INV0273,A,Vijayawada,Normal,Female,Food and Beverages,293.02,5,73.25,1538.35,2026-02-16,16:17,Credit card,1465.1,4.7619,73.25,6.7,2026-02
+INV0274,B,Eluru,Normal,Female,Sports and Travel,398.7,7,139.55,2930.45,2026-01-03,19:49,E-wallet,2790.9,4.7619,139.55,9.9,2026-01
+INV0275,A,Vijayawada,Normal,Male,Sports and Travel,303.08,7,106.08,2227.64,2026-06-09,20:47,E-wallet,2121.56,4.7619,106.08,5.9,2026-06
+INV0276,B,Eluru,Member,Male,Food and Beverages,311.5,6,93.45,1962.45,2026-01-12,19:45,E-wallet,1869.0,4.7619,93.45,9.8,2026-01
+INV0277,C,Guntur,Member,Male,Sports and Travel,247.83,5,61.96,1301.11,2026-06-11,12:27,Credit card,1239.15,4.7619,61.96,9.9,2026-06
+INV0278,C,Guntur,Member,Female,Food and Beverages,89.49,5,22.37,469.82,2026-01-25,12:33,Credit card,447.45,4.7619,22.37,4.5,2026-01
+INV0279,A,Vijayawada,Normal,Male,Fashion,486.99,9,219.15,4602.06,2026-05-14,11:59,Cash,4382.91,4.7619,219.15,6.8,2026-05
+INV0280,C,Guntur,Member,Male,Fashion,329.32,9,148.19,3112.07,2026-05-11,20:27,Credit card,2963.88,4.7619,148.19,5.0,2026-05
+INV0281,A,Vijayawada,Normal,Female,Sports and Travel,65.34,10,32.67,686.07,2026-06-12,12:33,Cash,653.4,4.7619,32.67,8.4,2026-06
+INV0282,B,Eluru,Member,Male,Health and Beauty,376.92,9,169.61,3561.89,2026-01-17,13:43,E-wallet,3392.28,4.7619,169.61,9.1,2026-01
+INV0283,C,Guntur,Member,Male,Fashion,320.73,4,64.15,1347.07,2026-03-07,11:39,E-wallet,1282.92,4.7619,64.15,5.0,2026-03
+INV0284,A,Vijayawada,Normal,Female,Electronics,331.09,1,16.55,347.64,2026-01-04,18:24,E-wallet,331.09,4.7619,16.55,5.8,2026-01
+INV0285,C,Guntur,Member,Female,Health and Beauty,43.57,9,19.61,411.74,2026-05-22,12:11,Cash,392.13,4.7619,19.61,8.6,2026-05
+INV0286,C,Guntur,Member,Female,Health and Beauty,38.96,2,3.9,81.82,2026-05-31,19:26,Credit card,77.92,4.7619,3.9,6.7,2026-05
+INV0287,B,Eluru,Normal,Male,Electronics,121.1,5,30.28,635.78,2026-05-27,19:19,Cash,605.5,4.7619,30.28,4.3,2026-05
+INV0288,B,Eluru,Normal,Male,Food and Beverages,459.86,7,160.95,3379.97,2026-03-24,11:02,Credit card,3219.02,4.7619,160.95,8.2,2026-03
+INV0289,A,Vijayawada,Member,Male,Food and Beverages,481.78,9,216.8,4552.82,2026-01-19,12:13,Credit card,4336.02,4.7619,216.8,4.7,2026-01
+INV0290,A,Vijayawada,Normal,Male,Food and Beverages,128.53,1,6.43,134.96,2026-05-22,19:52,E-wallet,128.53,4.7619,6.43,5.4,2026-05
+INV0291,B,Eluru,Member,Male,Home and Lifestyle,374.16,4,74.83,1571.47,2026-01-08,10:40,Cash,1496.64,4.7619,74.83,7.6,2026-01
+INV0292,A,Vijayawada,Normal,Female,Health and Beauty,494.62,7,173.12,3635.46,2026-04-23,20:34,E-wallet,3462.34,4.7619,173.12,10.0,2026-04
+INV0293,B,Eluru,Member,Male,Home and Lifestyle,290.94,5,72.73,1527.43,2026-04-11,11:43,Cash,1454.7,4.7619,72.73,8.4,2026-04
+INV0294,A,Vijayawada,Member,Female,Fashion,455.72,4,91.14,1914.02,2026-03-06,16:44,E-wallet,1822.88,4.7619,91.14,6.6,2026-03
+INV0295,B,Eluru,Member,Male,Home and Lifestyle,222.95,9,100.33,2106.88,2026-04-03,14:39,Cash,2006.55,4.7619,100.33,7.8,2026-04
+INV0296,A,Vijayawada,Member,Female,Home and Lifestyle,354.29,4,70.86,1488.02,2026-01-28,12:21,Cash,1417.16,4.7619,70.86,9.8,2026-01
+INV0297,B,Eluru,Member,Female,Health and Beauty,143.07,7,50.07,1051.56,2026-01-06,14:24,Credit card,1001.49,4.7619,50.07,6.2,2026-01
+INV0298,B,Eluru,Member,Male,Fashion,32.37,8,12.95,271.91,2026-04-03,21:48,E-wallet,258.96,4.7619,12.95,5.2,2026-04
+INV0299,C,Guntur,Normal,Female,Sports and Travel,229.26,4,45.85,962.89,2026-02-18,09:07,E-wallet,917.04,4.7619,45.85,9.1,2026-02
+INV0300,A,Vijayawada,Member,Female,Health and Beauty,176.04,5,44.01,924.21,2026-04-16,19:53,Credit card,880.2,4.7619,44.01,5.7,2026-04
+INV0301,A,Vijayawada,Normal,Female,Electronics,149.44,1,7.47,156.91,2026-02-28,15:54,Cash,149.44,4.7619,7.47,4.2,2026-02
+INV0302,C,Guntur,Normal,Male,Electronics,31.98,1,1.6,33.58,2026-03-17,16:07,Cash,31.98,4.7619,1.6,8.3,2026-03
+INV0303,A,Vijayawada,Member,Male,Fashion,161.59,10,80.8,1696.7,2026-01-08,17:26,Credit card,1615.9,4.7619,80.8,4.3,2026-01
+INV0304,A,Vijayawada,Member,Male,Fashion,416.5,1,20.83,437.33,2026-05-26,10:03,Credit card,416.5,4.7619,20.83,8.8,2026-05
+INV0305,B,Eluru,Normal,Female,Food and Beverages,55.22,8,22.09,463.85,2026-03-17,18:50,E-wallet,441.76,4.7619,22.09,8.5,2026-03
+INV0306,B,Eluru,Normal,Male,Electronics,337.6,9,151.92,3190.32,2026-03-16,21:09,Credit card,3038.4,4.7619,151.92,7.8,2026-03
+INV0307,B,Eluru,Normal,Female,Home and Lifestyle,66.71,7,23.35,490.32,2026-06-04,13:01,Cash,466.97,4.7619,23.35,4.4,2026-06
+INV0308,B,Eluru,Member,Male,Home and Lifestyle,79.65,1,3.98,83.63,2026-06-12,19:00,E-wallet,79.65,4.7619,3.98,7.5,2026-06
+INV0309,B,Eluru,Member,Female,Food and Beverages,455.97,1,22.8,478.77,2026-01-23,16:56,Credit card,455.97,4.7619,22.8,9.1,2026-01
+INV0310,B,Eluru,Member,Female,Food and Beverages,427.4,4,85.48,1795.08,2026-05-02,20:43,Credit card,1709.6,4.7619,85.48,6.3,2026-05
+INV0311,C,Guntur,Member,Female,Electronics,430.21,9,193.59,4065.48,2026-02-17,18:58,Cash,3871.89,4.7619,193.59,4.2,2026-02
+INV0312,A,Vijayawada,Normal,Male,Sports and Travel,267.65,2,26.77,562.07,2026-01-07,12:36,Cash,535.3,4.7619,26.77,6.1,2026-01
+INV0313,C,Guntur,Normal,Female,Electronics,22.47,2,2.25,47.19,2026-05-06,19:48,Cash,44.94,4.7619,2.25,8.1,2026-05
+INV0314,A,Vijayawada,Normal,Male,Health and Beauty,270.23,4,54.05,1134.97,2026-03-06,12:48,Cash,1080.92,4.7619,54.05,9.8,2026-03
+INV0315,B,Eluru,Member,Female,Home and Lifestyle,23.49,3,3.52,73.99,2026-06-03,19:45,Credit card,70.47,4.7619,3.52,9.6,2026-06
+INV0316,C,Guntur,Normal,Female,Sports and Travel,88.41,2,8.84,185.66,2026-05-23,13:29,Credit card,176.82,4.7619,8.84,9.4,2026-05
+INV0317,A,Vijayawada,Member,Female,Health and Beauty,191.49,5,47.87,1005.32,2026-01-18,20:08,Cash,957.45,4.7619,47.87,4.5,2026-01
+INV0318,C,Guntur,Member,Female,Health and Beauty,480.96,4,96.19,2020.03,2026-03-09,13:36,Cash,1923.84,4.7619,96.19,7.3,2026-03
+INV0319,B,Eluru,Member,Female,Electronics,92.49,5,23.12,485.57,2026-05-11,18:33,Cash,462.45,4.7619,23.12,5.2,2026-05
+INV0320,A,Vijayawada,Normal,Female,Home and Lifestyle,258.65,5,64.66,1357.91,2026-05-09,20:23,Cash,1293.25,4.7619,64.66,6.7,2026-05
+INV0321,C,Guntur,Member,Female,Food and Beverages,410.21,4,82.04,1722.88,2026-04-09,20:17,Credit card,1640.84,4.7619,82.04,7.4,2026-04
+INV0322,B,Eluru,Member,Male,Home and Lifestyle,236.11,7,82.64,1735.41,2026-01-05,09:36,Credit card,1652.77,4.7619,82.64,5.4,2026-01
+INV0323,C,Guntur,Member,Female,Home and Lifestyle,455.63,6,136.69,2870.47,2026-05-29,14:10,E-wallet,2733.78,4.7619,136.69,4.7,2026-05
+INV0324,A,Vijayawada,Normal,Male,Home and Lifestyle,343.57,9,154.61,3246.74,2026-03-11,09:50,E-wallet,3092.13,4.7619,154.61,7.1,2026-03
+INV0325,B,Eluru,Normal,Male,Electronics,298.48,10,149.24,3134.04,2026-06-10,16:22,E-wallet,2984.8,4.7619,149.24,7.6,2026-06
+INV0326,A,Vijayawada,Member,Female,Health and Beauty,187.51,1,9.38,196.89,2026-03-23,20:50,E-wallet,187.51,4.7619,9.38,8.6,2026-03
+INV0327,C,Guntur,Normal,Male,Sports and Travel,478.46,9,215.31,4521.45,2026-03-22,09:48,Cash,4306.14,4.7619,215.31,9.4,2026-03
+INV0328,C,Guntur,Member,Female,Sports and Travel,162.83,3,24.42,512.91,2026-06-24,21:30,E-wallet,488.49,4.7619,24.42,4.1,2026-06
+INV0329,B,Eluru,Normal,Male,Fashion,346.98,3,52.05,1092.99,2026-03-05,13:15,Credit card,1040.94,4.7619,52.05,6.0,2026-03
+INV0330,C,Guntur,Normal,Female,Electronics,113.25,9,50.96,1070.21,2026-01-19,10:07,Credit card,1019.25,4.7619,50.96,9.0,2026-01
+INV0331,C,Guntur,Member,Male,Food and Beverages,11.14,3,1.67,35.09,2026-02-06,09:14,Cash,33.42,4.7619,1.67,4.0,2026-02
+INV0332,A,Vijayawada,Member,Female,Home and Lifestyle,412.74,9,185.73,3900.39,2026-02-04,10:39,E-wallet,3714.66,4.7619,185.73,6.9,2026-02
+INV0333,B,Eluru,Normal,Female,Health and Beauty,147.36,4,29.47,618.91,2026-03-16,11:07,E-wallet,589.44,4.7619,29.47,7.8,2026-03
+INV0334,A,Vijayawada,Member,Female,Electronics,474.37,2,47.44,996.18,2026-05-03,14:15,Credit card,948.74,4.7619,47.44,4.5,2026-05
+INV0335,C,Guntur,Normal,Male,Fashion,422.62,6,126.79,2662.51,2026-01-13,16:46,E-wallet,2535.72,4.7619,126.79,5.4,2026-01
+INV0336,C,Guntur,Normal,Male,Health and Beauty,206.64,7,72.32,1518.8,2026-02-24,19:53,Cash,1446.48,4.7619,72.32,7.5,2026-02
+INV0337,C,Guntur,Normal,Female,Sports and Travel,120.75,9,54.34,1141.09,2026-01-21,11:52,E-wallet,1086.75,4.7619,54.34,7.9,2026-01
+INV0338,B,Eluru,Member,Male,Health and Beauty,102.04,7,35.71,749.99,2026-03-15,18:35,Credit card,714.28,4.7619,35.71,4.4,2026-03
+INV0339,B,Eluru,Member,Male,Health and Beauty,128.55,4,25.71,539.91,2026-01-30,12:12,E-wallet,514.2,4.7619,25.71,8.7,2026-01
+INV0340,B,Eluru,Normal,Male,Fashion,206.71,2,20.67,434.09,2026-05-07,19:40,Cash,413.42,4.7619,20.67,5.9,2026-05
+INV0341,C,Guntur,Normal,Male,Health and Beauty,102.63,10,51.31,1077.61,2026-02-07,09:22,Credit card,1026.3,4.7619,51.31,6.8,2026-02
+INV0342,B,Eluru,Normal,Female,Home and Lifestyle,130.94,9,58.92,1237.38,2026-05-19,17:00,E-wallet,1178.46,4.7619,58.92,5.6,2026-05
+INV0343,C,Guntur,Normal,Male,Electronics,434.61,4,86.92,1825.36,2026-05-21,11:48,Credit card,1738.44,4.7619,86.92,6.3,2026-05
+INV0344,C,Guntur,Member,Male,Sports and Travel,53.75,10,26.88,564.38,2026-06-10,20:26,Cash,537.5,4.7619,26.88,8.2,2026-06
+INV0345,B,Eluru,Member,Female,Sports and Travel,78.17,5,19.54,410.39,2026-04-11,09:23,E-wallet,390.85,4.7619,19.54,9.7,2026-04
+INV0346,C,Guntur,Member,Male,Electronics,472.55,9,212.65,4465.6,2026-05-20,13:41,Cash,4252.95,4.7619,212.65,6.2,2026-05
+INV0347,C,Guntur,Member,Female,Fashion,255.2,9,114.84,2411.64,2026-04-15,20:06,Cash,2296.8,4.7619,114.84,5.1,2026-04
+INV0348,A,Vijayawada,Normal,Female,Food and Beverages,412.87,2,41.29,867.03,2026-06-15,19:53,Credit card,825.74,4.7619,41.29,5.3,2026-06
+INV0349,A,Vijayawada,Member,Male,Home and Lifestyle,379.47,2,37.95,796.89,2026-01-18,11:27,Credit card,758.94,4.7619,37.95,7.9,2026-01
+INV0350,A,Vijayawada,Normal,Female,Home and Lifestyle,344.28,6,103.28,2168.96,2026-01-21,20:42,E-wallet,2065.68,4.7619,103.28,8.0,2026-01
+INV0351,A,Vijayawada,Member,Male,Sports and Travel,64.64,10,32.32,678.72,2026-03-15,21:36,Credit card,646.4,4.7619,32.32,6.0,2026-03
+INV0352,B,Eluru,Member,Female,Electronics,357.6,10,178.8,3754.8,2026-04-21,14:16,Credit card,3576.0,4.7619,178.8,5.6,2026-04
+INV0353,A,Vijayawada,Normal,Male,Fashion,237.41,4,47.48,997.12,2026-03-06,12:54,E-wallet,949.64,4.7619,47.48,5.3,2026-03
+INV0354,B,Eluru,Member,Male,Electronics,429.99,6,129.0,2708.94,2026-06-24,17:33,Cash,2579.94,4.7619,129.0,5.6,2026-06
+INV0355,A,Vijayawada,Normal,Female,Home and Lifestyle,177.48,7,62.12,1304.48,2026-02-26,20:15,E-wallet,1242.36,4.7619,62.12,8.0,2026-02
+INV0356,A,Vijayawada,Member,Male,Electronics,487.36,3,73.1,1535.18,2026-01-08,09:22,Cash,1462.08,4.7619,73.1,5.7,2026-01
+INV0357,A,Vijayawada,Normal,Female,Sports and Travel,205.02,4,41.0,861.08,2026-06-06,10:33,Cash,820.08,4.7619,41.0,8.5,2026-06
+INV0358,C,Guntur,Normal,Male,Food and Beverages,339.1,4,67.82,1424.22,2026-04-29,13:55,Credit card,1356.4,4.7619,67.82,7.9,2026-04
+INV0359,B,Eluru,Normal,Female,Fashion,189.18,10,94.59,1986.39,2026-01-26,17:09,E-wallet,1891.8,4.7619,94.59,7.5,2026-01
+INV0360,C,Guntur,Normal,Male,Home and Lifestyle,491.01,8,196.4,4124.48,2026-03-06,09:46,Credit card,3928.08,4.7619,196.4,5.7,2026-03
+INV0361,A,Vijayawada,Normal,Male,Fashion,446.17,9,200.78,4216.31,2026-04-24,13:19,Cash,4015.53,4.7619,200.78,6.7,2026-04
+INV0362,B,Eluru,Member,Male,Sports and Travel,213.66,6,64.1,1346.06,2026-05-02,13:45,Cash,1281.96,4.7619,64.1,7.7,2026-05
+INV0363,B,Eluru,Normal,Male,Health and Beauty,405.41,2,40.54,851.36,2026-05-21,11:29,Credit card,810.82,4.7619,40.54,6.7,2026-05
+INV0364,A,Vijayawada,Member,Male,Electronics,34.49,1,1.72,36.21,2026-03-18,10:10,E-wallet,34.49,4.7619,1.72,5.5,2026-03
+INV0365,B,Eluru,Member,Male,Electronics,63.36,4,12.67,266.11,2026-03-31,17:11,E-wallet,253.44,4.7619,12.67,6.8,2026-03
+INV0366,B,Eluru,Normal,Male,Fashion,300.84,7,105.29,2211.17,2026-06-03,14:03,E-wallet,2105.88,4.7619,105.29,8.4,2026-06
+INV0367,A,Vijayawada,Normal,Male,Fashion,472.41,5,118.1,2480.15,2026-01-08,21:41,Credit card,2362.05,4.7619,118.1,8.3,2026-01
+INV0368,C,Guntur,Member,Female,Home and Lifestyle,123.7,7,43.3,909.2,2026-03-29,10:21,Cash,865.9,4.7619,43.3,7.0,2026-03
+INV0369,A,Vijayawada,Member,Male,Home and Lifestyle,419.35,4,83.87,1761.27,2026-06-19,19:20,Credit card,1677.4,4.7619,83.87,5.9,2026-06
+INV0370,B,Eluru,Member,Female,Food and Beverages,262.19,6,78.66,1651.8,2026-04-03,11:43,Cash,1573.14,4.7619,78.66,4.0,2026-04
+INV0371,A,Vijayawada,Member,Male,Electronics,85.37,7,29.88,627.47,2026-05-09,17:28,E-wallet,597.59,4.7619,29.88,6.2,2026-05
+INV0372,A,Vijayawada,Member,Female,Electronics,25.98,3,3.9,81.84,2026-03-31,09:17,Cash,77.94,4.7619,3.9,5.5,2026-03
+INV0373,A,Vijayawada,Member,Male,Food and Beverages,185.7,4,37.14,779.94,2026-02-27,18:44,E-wallet,742.8,4.7619,37.14,7.0,2026-02
+INV0374,C,Guntur,Normal,Female,Food and Beverages,378.37,5,94.59,1986.44,2026-01-22,10:55,Cash,1891.85,4.7619,94.59,5.3,2026-01
+INV0375,A,Vijayawada,Member,Female,Electronics,362.39,8,144.96,3044.08,2026-03-17,18:50,E-wallet,2899.12,4.7619,144.96,4.9,2026-03
+INV0376,C,Guntur,Normal,Male,Sports and Travel,448.11,7,156.84,3293.61,2026-05-29,12:22,Credit card,3136.77,4.7619,156.84,9.3,2026-05
+INV0377,B,Eluru,Member,Male,Electronics,110.29,8,44.12,926.44,2026-04-22,15:45,Credit card,882.32,4.7619,44.12,4.4,2026-04
+INV0378,B,Eluru,Member,Female,Electronics,470.98,5,117.75,2472.65,2026-02-09,21:35,Credit card,2354.9,4.7619,117.75,8.6,2026-02
+INV0379,B,Eluru,Member,Female,Sports and Travel,414.15,2,41.41,869.71,2026-04-26,15:44,Cash,828.3,4.7619,41.41,6.4,2026-04
+INV0380,A,Vijayawada,Member,Female,Home and Lifestyle,385.12,9,173.3,3639.38,2026-02-23,14:36,Cash,3466.08,4.7619,173.3,9.8,2026-02
+INV0381,C,Guntur,Member,Male,Electronics,109.75,5,27.44,576.19,2026-05-08,11:21,E-wallet,548.75,4.7619,27.44,5.1,2026-05
+INV0382,B,Eluru,Member,Female,Sports and Travel,368.55,4,73.71,1547.91,2026-05-21,15:57,Credit card,1474.2,4.7619,73.71,9.4,2026-05
+INV0383,A,Vijayawada,Normal,Female,Health and Beauty,359.18,3,53.88,1131.42,2026-05-03,14:35,E-wallet,1077.54,4.7619,53.88,5.3,2026-05
+INV0384,B,Eluru,Normal,Female,Electronics,202.67,5,50.67,1064.02,2026-01-31,18:09,E-wallet,1013.35,4.7619,50.67,5.6,2026-01
+INV0385,B,Eluru,Normal,Female,Food and Beverages,296.05,10,148.03,3108.53,2026-03-09,12:46,Cash,2960.5,4.7619,148.03,4.8,2026-03
+INV0386,A,Vijayawada,Member,Female,Electronics,60.23,1,3.01,63.24,2026-02-05,09:40,E-wallet,60.23,4.7619,3.01,9.0,2026-02
+INV0387,C,Guntur,Member,Female,Fashion,360.02,6,108.01,2268.13,2026-06-16,21:56,Cash,2160.12,4.7619,108.01,4.2,2026-06
+INV0388,A,Vijayawada,Normal,Male,Home and Lifestyle,105.67,6,31.7,665.72,2026-01-03,09:48,E-wallet,634.02,4.7619,31.7,6.6,2026-01
+INV0389,A,Vijayawada,Member,Male,Home and Lifestyle,162.87,10,81.44,1710.14,2026-05-26,09:18,E-wallet,1628.7,4.7619,81.44,9.0,2026-05
+INV0390,B,Eluru,Member,Female,Home and Lifestyle,354.81,2,35.48,745.1,2026-02-28,21:18,Credit card,709.62,4.7619,35.48,7.3,2026-02
+INV0391,A,Vijayawada,Member,Female,Electronics,274.96,5,68.74,1443.54,2026-03-21,14:39,Cash,1374.8,4.7619,68.74,9.8,2026-03
+INV0392,B,Eluru,Member,Male,Home and Lifestyle,280.83,10,140.42,2948.72,2026-06-21,15:01,Credit card,2808.3,4.7619,140.42,8.0,2026-06
+INV0393,A,Vijayawada,Member,Female,Fashion,44.74,8,17.9,375.82,2026-01-16,15:18,E-wallet,357.92,4.7619,17.9,4.1,2026-01
+INV0394,A,Vijayawada,Member,Female,Electronics,278.94,5,69.73,1464.43,2026-05-20,09:05,Cash,1394.7,4.7619,69.73,6.6,2026-05
+INV0395,B,Eluru,Member,Female,Health and Beauty,306.7,8,122.68,2576.28,2026-02-19,17:18,Credit card,2453.6,4.7619,122.68,6.0,2026-02
+INV0396,B,Eluru,Normal,Female,Sports and Travel,110.65,7,38.73,813.28,2026-03-25,14:06,E-wallet,774.55,4.7619,38.73,4.7,2026-03
+INV0397,C,Guntur,Member,Male,Home and Lifestyle,214.98,6,64.49,1354.37,2026-01-29,16:17,E-wallet,1289.88,4.7619,64.49,6.6,2026-01
+INV0398,A,Vijayawada,Member,Male,Health and Beauty,15.63,10,7.82,164.12,2026-02-27,13:27,Credit card,156.3,4.7619,7.82,7.3,2026-02
+INV0399,B,Eluru,Member,Female,Food and Beverages,355.23,9,159.85,3356.92,2026-03-12,19:02,Credit card,3197.07,4.7619,159.85,7.1,2026-03
+INV0400,C,Guntur,Normal,Male,Health and Beauty,141.58,8,56.63,1189.27,2026-06-03,19:54,E-wallet,1132.64,4.7619,56.63,5.0,2026-06
+INV0401,C,Guntur,Normal,Male,Home and Lifestyle,476.2,9,214.29,4500.09,2026-05-27,12:34,E-wallet,4285.8,4.7619,214.29,7.3,2026-05
+INV0402,A,Vijayawada,Normal,Female,Electronics,17.4,3,2.61,54.81,2026-01-10,17:32,Credit card,52.2,4.7619,2.61,5.9,2026-01
+INV0403,C,Guntur,Member,Female,Fashion,302.86,4,60.57,1272.01,2026-01-10,13:14,E-wallet,1211.44,4.7619,60.57,8.4,2026-01
+INV0404,A,Vijayawada,Normal,Male,Health and Beauty,109.29,6,32.79,688.53,2026-01-25,21:27,Cash,655.74,4.7619,32.79,4.1,2026-01
+INV0405,C,Guntur,Member,Female,Fashion,134.02,4,26.8,562.88,2026-06-13,17:44,Credit card,536.08,4.7619,26.8,5.1,2026-06
+INV0406,B,Eluru,Normal,Male,Electronics,488.73,1,24.44,513.17,2026-02-23,10:34,E-wallet,488.73,4.7619,24.44,4.5,2026-02
+INV0407,A,Vijayawada,Member,Female,Food and Beverages,222.67,4,44.53,935.21,2026-06-04,18:18,Cash,890.68,4.7619,44.53,7.3,2026-06
+INV0408,A,Vijayawada,Member,Male,Food and Beverages,128.59,4,25.72,540.08,2026-05-31,12:46,E-wallet,514.36,4.7619,25.72,6.1,2026-05
+INV0409,B,Eluru,Normal,Female,Sports and Travel,142.7,2,14.27,299.67,2026-06-27,11:57,Cash,285.4,4.7619,14.27,8.0,2026-06
+INV0410,B,Eluru,Normal,Male,Health and Beauty,192.38,7,67.33,1413.99,2026-05-07,11:35,E-wallet,1346.66,4.7619,67.33,5.7,2026-05
+INV0411,B,Eluru,Member,Female,Electronics,204.75,6,61.43,1289.93,2026-01-08,11:45,Credit card,1228.5,4.7619,61.43,6.6,2026-01
+INV0412,A,Vijayawada,Member,Female,Home and Lifestyle,296.38,9,133.37,2800.79,2026-01-28,09:53,Cash,2667.42,4.7619,133.37,8.0,2026-01
+INV0413,C,Guntur,Member,Female,Home and Lifestyle,232.63,10,116.32,2442.62,2026-06-17,12:49,E-wallet,2326.3,4.7619,116.32,9.6,2026-06
+INV0414,B,Eluru,Normal,Female,Fashion,414.12,6,124.24,2608.96,2026-01-04,14:06,Cash,2484.72,4.7619,124.24,6.8,2026-01
+INV0415,C,Guntur,Normal,Male,Fashion,147.71,3,22.16,465.29,2026-05-01,09:37,Credit card,443.13,4.7619,22.16,4.7,2026-05
+INV0416,A,Vijayawada,Normal,Female,Fashion,44.54,10,22.27,467.67,2026-04-19,12:18,E-wallet,445.4,4.7619,22.27,8.8,2026-04
+INV0417,A,Vijayawada,Normal,Female,Food and Beverages,161.81,8,64.72,1359.2,2026-01-21,21:57,Cash,1294.48,4.7619,64.72,9.0,2026-01
+INV0418,B,Eluru,Normal,Male,Fashion,457.76,5,114.44,2403.24,2026-06-26,18:57,E-wallet,2288.8,4.7619,114.44,5.4,2026-06
+INV0419,A,Vijayawada,Normal,Female,Sports and Travel,60.26,9,27.12,569.46,2026-02-04,15:21,Cash,542.34,4.7619,27.12,9.2,2026-02
+INV0420,B,Eluru,Normal,Female,Health and Beauty,443.34,7,155.17,3258.55,2026-02-26,14:08,Cash,3103.38,4.7619,155.17,6.8,2026-02
+INV0421,C,Guntur,Member,Male,Sports and Travel,97.83,4,19.57,410.89,2026-05-25,15:39,Cash,391.32,4.7619,19.57,8.3,2026-05
+INV0422,B,Eluru,Normal,Female,Health and Beauty,396.82,6,119.05,2499.97,2026-05-06,19:31,Credit card,2380.92,4.7619,119.05,9.3,2026-05
+INV0423,B,Eluru,Normal,Male,Food and Beverages,183.59,3,27.54,578.31,2026-01-28,19:13,E-wallet,550.77,4.7619,27.54,4.3,2026-01
+INV0424,B,Eluru,Member,Male,Home and Lifestyle,141.12,6,42.34,889.06,2026-06-01,16:42,Cash,846.72,4.7619,42.34,6.5,2026-06
+INV0425,A,Vijayawada,Member,Male,Fashion,220.18,3,33.03,693.57,2026-06-06,10:33,E-wallet,660.54,4.7619,33.03,7.3,2026-06
+INV0426,A,Vijayawada,Member,Male,Sports and Travel,319.4,1,15.97,335.37,2026-06-06,15:23,Credit card,319.4,4.7619,15.97,7.1,2026-06
+INV0427,A,Vijayawada,Member,Female,Fashion,202.01,1,10.1,212.11,2026-02-18,15:52,Cash,202.01,4.7619,10.1,4.1,2026-02
+INV0428,A,Vijayawada,Member,Female,Sports and Travel,430.08,3,64.51,1354.75,2026-06-09,18:59,Cash,1290.24,4.7619,64.51,8.4,2026-06
+INV0429,A,Vijayawada,Member,Female,Health and Beauty,272.47,1,13.62,286.09,2026-03-21,17:50,E-wallet,272.47,4.7619,13.62,5.7,2026-03
+INV0430,C,Guntur,Member,Male,Food and Beverages,231.13,3,34.67,728.06,2026-06-22,11:10,Cash,693.39,4.7619,34.67,6.5,2026-06
+INV0431,A,Vijayawada,Normal,Male,Fashion,403.73,3,60.56,1271.75,2026-05-16,14:05,E-wallet,1211.19,4.7619,60.56,7.3,2026-05
+INV0432,C,Guntur,Member,Female,Fashion,42.62,9,19.18,402.76,2026-03-07,21:44,Credit card,383.58,4.7619,19.18,6.6,2026-03
+INV0433,A,Vijayawada,Member,Female,Health and Beauty,283.94,3,42.59,894.41,2026-03-05,16:58,E-wallet,851.82,4.7619,42.59,6.2,2026-03
+INV0434,C,Guntur,Member,Female,Electronics,191.05,10,95.53,2006.03,2026-06-07,19:01,Credit card,1910.5,4.7619,95.53,9.1,2026-06
+INV0435,A,Vijayawada,Member,Male,Food and Beverages,12.6,2,1.26,26.46,2026-06-13,16:08,Credit card,25.2,4.7619,1.26,7.3,2026-06
+INV0436,A,Vijayawada,Normal,Female,Electronics,181.6,10,90.8,1906.8,2026-02-13,21:58,E-wallet,1816.0,4.7619,90.8,8.0,2026-02
+INV0437,C,Guntur,Member,Male,Electronics,446.3,10,223.15,4686.15,2026-01-21,18:35,Credit card,4463.0,4.7619,223.15,7.5,2026-01
+INV0438,B,Eluru,Member,Female,Electronics,381.55,10,190.78,4006.28,2026-02-23,16:39,E-wallet,3815.5,4.7619,190.78,5.1,2026-02
+INV0439,A,Vijayawada,Normal,Female,Food and Beverages,115.31,10,57.66,1210.76,2026-01-02,10:11,E-wallet,1153.1,4.7619,57.66,8.9,2026-01
+INV0440,B,Eluru,Normal,Male,Health and Beauty,479.66,1,23.98,503.64,2026-06-15,11:29,Cash,479.66,4.7619,23.98,5.9,2026-06
+INV0441,A,Vijayawada,Normal,Male,Sports and Travel,414.7,5,103.68,2177.18,2026-06-04,12:06,Credit card,2073.5,4.7619,103.68,4.4,2026-06
+INV0442,A,Vijayawada,Normal,Female,Health and Beauty,409.32,4,81.86,1719.14,2026-03-25,18:36,Cash,1637.28,4.7619,81.86,6.6,2026-03
+INV0443,A,Vijayawada,Normal,Female,Sports and Travel,237.36,6,71.21,1495.37,2026-04-06,11:14,Cash,1424.16,4.7619,71.21,7.8,2026-04
+INV0444,B,Eluru,Member,Male,Health and Beauty,336.76,6,101.03,2121.59,2026-06-06,15:39,Cash,2020.56,4.7619,101.03,9.0,2026-06
+INV0445,B,Eluru,Normal,Female,Health and Beauty,376.52,1,18.83,395.35,2026-06-25,19:19,E-wallet,376.52,4.7619,18.83,9.6,2026-06
+INV0446,C,Guntur,Member,Female,Electronics,405.27,10,202.63,4255.33,2026-06-12,21:12,Cash,4052.7,4.7619,202.63,9.8,2026-06
+INV0447,C,Guntur,Normal,Female,Health and Beauty,186.61,3,27.99,587.82,2026-02-17,13:34,Credit card,559.83,4.7619,27.99,4.1,2026-02
+INV0448,B,Eluru,Normal,Male,Electronics,459.14,1,22.96,482.1,2026-04-09,11:15,Cash,459.14,4.7619,22.96,9.2,2026-04
+INV0449,B,Eluru,Member,Female,Electronics,201.39,4,40.28,845.84,2026-06-20,10:09,Cash,805.56,4.7619,40.28,6.3,2026-06
+INV0450,C,Guntur,Member,Male,Sports and Travel,435.52,2,43.55,914.59,2026-02-28,13:50,Cash,871.04,4.7619,43.55,9.9,2026-02
+INV0451,B,Eluru,Normal,Female,Health and Beauty,404.16,4,80.83,1697.47,2026-02-01,19:17,E-wallet,1616.64,4.7619,80.83,8.1,2026-02
+INV0452,B,Eluru,Normal,Female,Food and Beverages,63.93,5,15.98,335.63,2026-02-28,17:40,Credit card,319.65,4.7619,15.98,5.7,2026-02
+INV0453,C,Guntur,Normal,Female,Home and Lifestyle,376.42,7,131.75,2766.69,2026-05-30,14:49,E-wallet,2634.94,4.7619,131.75,6.7,2026-05
+INV0454,B,Eluru,Normal,Male,Food and Beverages,93.17,4,18.63,391.31,2026-04-29,19:42,E-wallet,372.68,4.7619,18.63,9.0,2026-04
+INV0455,B,Eluru,Member,Male,Fashion,345.99,6,103.8,2179.74,2026-04-04,21:12,Credit card,2075.94,4.7619,103.8,7.4,2026-04
+INV0456,B,Eluru,Normal,Female,Home and Lifestyle,324.86,6,97.46,2046.62,2026-06-17,19:21,Cash,1949.16,4.7619,97.46,6.5,2026-06
+INV0457,B,Eluru,Normal,Female,Health and Beauty,458.68,4,91.74,1926.46,2026-03-03,19:06,Cash,1834.72,4.7619,91.74,9.9,2026-03
+INV0458,C,Guntur,Normal,Female,Food and Beverages,371.34,8,148.54,3119.26,2026-06-12,11:19,Cash,2970.72,4.7619,148.54,9.4,2026-06
+INV0459,C,Guntur,Normal,Female,Sports and Travel,305.49,9,137.47,2886.88,2026-04-20,12:59,E-wallet,2749.41,4.7619,137.47,6.6,2026-04
+INV0460,A,Vijayawada,Normal,Female,Electronics,337.96,10,168.98,3548.58,2026-01-11,10:49,E-wallet,3379.6,4.7619,168.98,5.3,2026-01
+INV0461,B,Eluru,Normal,Male,Fashion,242.73,2,24.27,509.73,2026-06-09,12:14,Cash,485.46,4.7619,24.27,7.2,2026-06
+INV0462,A,Vijayawada,Normal,Male,Home and Lifestyle,382.05,8,152.82,3209.22,2026-02-25,15:39,E-wallet,3056.4,4.7619,152.82,6.0,2026-02
+INV0463,A,Vijayawada,Member,Male,Food and Beverages,123.93,10,61.97,1301.27,2026-06-13,21:12,Cash,1239.3,4.7619,61.97,5.0,2026-06
+INV0464,C,Guntur,Member,Male,Health and Beauty,390.63,6,117.19,2460.97,2026-05-10,15:10,Credit card,2343.78,4.7619,117.19,8.8,2026-05
+INV0465,A,Vijayawada,Normal,Male,Health and Beauty,244.46,10,122.23,2566.83,2026-06-01,11:43,Credit card,2444.6,4.7619,122.23,9.3,2026-06
+INV0466,A,Vijayawada,Member,Female,Fashion,235.2,10,117.6,2469.6,2026-01-09,14:12,Cash,2352.0,4.7619,117.6,7.4,2026-01
+INV0467,C,Guntur,Member,Male,Sports and Travel,495.97,1,24.8,520.77,2026-03-22,17:39,Credit card,495.97,4.7619,24.8,5.2,2026-03
+INV0468,B,Eluru,Member,Male,Home and Lifestyle,240.73,9,108.33,2274.9,2026-02-07,11:59,E-wallet,2166.57,4.7619,108.33,4.7,2026-02
+INV0469,B,Eluru,Normal,Female,Food and Beverages,70.38,7,24.63,517.29,2026-03-03,16:12,Cash,492.66,4.7619,24.63,9.7,2026-03
+INV0470,A,Vijayawada,Normal,Male,Health and Beauty,259.97,9,116.99,2456.72,2026-04-05,14:03,E-wallet,2339.73,4.7619,116.99,9.6,2026-04
+INV0471,A,Vijayawada,Member,Male,Home and Lifestyle,334.22,6,100.27,2105.59,2026-02-22,11:27,E-wallet,2005.32,4.7619,100.27,5.1,2026-02
+INV0472,B,Eluru,Normal,Female,Health and Beauty,452.56,6,135.77,2851.13,2026-01-06,11:09,E-wallet,2715.36,4.7619,135.77,9.4,2026-01
+INV0473,A,Vijayawada,Normal,Male,Food and Beverages,367.44,5,91.86,1929.06,2026-05-07,17:30,Credit card,1837.2,4.7619,91.86,7.1,2026-05
+INV0474,C,Guntur,Member,Female,Fashion,298.58,4,59.72,1254.04,2026-04-24,09:19,Cash,1194.32,4.7619,59.72,5.4,2026-04
+INV0475,A,Vijayawada,Normal,Male,Fashion,281.63,1,14.08,295.71,2026-04-19,15:45,E-wallet,281.63,4.7619,14.08,5.4,2026-04
+INV0476,C,Guntur,Member,Male,Food and Beverages,299.07,5,74.77,1570.12,2026-01-16,15:01,Credit card,1495.35,4.7619,74.77,6.6,2026-01
+INV0477,A,Vijayawada,Member,Male,Health and Beauty,355.0,2,35.5,745.5,2026-03-23,21:42,Cash,710.0,4.7619,35.5,8.6,2026-03
+INV0478,C,Guntur,Normal,Female,Food and Beverages,326.83,3,49.02,1029.51,2026-06-29,18:43,E-wallet,980.49,4.7619,49.02,4.7,2026-06
+INV0479,B,Eluru,Member,Male,Food and Beverages,280.07,4,56.01,1176.29,2026-02-13,11:10,Credit card,1120.28,4.7619,56.01,5.3,2026-02
+INV0480,C,Guntur,Member,Male,Electronics,238.18,9,107.18,2250.8,2026-01-12,09:42,Credit card,2143.62,4.7619,107.18,6.4,2026-01
+INV0481,C,Guntur,Member,Male,Fashion,288.55,1,14.43,302.98,2026-03-26,16:22,Credit card,288.55,4.7619,14.43,6.2,2026-03
+INV0482,B,Eluru,Normal,Male,Food and Beverages,19.39,3,2.91,61.08,2026-06-26,11:50,E-wallet,58.17,4.7619,2.91,5.8,2026-06
+INV0483,A,Vijayawada,Member,Female,Home and Lifestyle,481.13,8,192.45,4041.49,2026-01-17,14:18,Credit card,3849.04,4.7619,192.45,5.8,2026-01
+INV0484,B,Eluru,Normal,Male,Health and Beauty,474.11,3,71.12,1493.45,2026-06-26,19:35,Credit card,1422.33,4.7619,71.12,6.7,2026-06
+INV0485,B,Eluru,Normal,Female,Home and Lifestyle,360.86,9,162.39,3410.13,2026-03-24,18:59,E-wallet,3247.74,4.7619,162.39,4.9,2026-03
+INV0486,C,Guntur,Normal,Male,Food and Beverages,426.27,10,213.13,4475.83,2026-04-24,12:37,E-wallet,4262.7,4.7619,213.13,4.6,2026-04
+INV0487,C,Guntur,Member,Male,Electronics,83.73,9,37.68,791.25,2026-06-01,14:41,Cash,753.57,4.7619,37.68,8.5,2026-06
+INV0488,B,Eluru,Member,Female,Fashion,96.82,8,38.73,813.29,2026-01-27,09:14,E-wallet,774.56,4.7619,38.73,5.3,2026-01
+INV0489,A,Vijayawada,Member,Female,Fashion,132.23,2,13.22,277.68,2026-03-25,20:22,E-wallet,264.46,4.7619,13.22,5.8,2026-03
+INV0490,A,Vijayawada,Normal,Female,Fashion,225.63,2,22.56,473.82,2026-05-29,17:19,Cash,451.26,4.7619,22.56,8.9,2026-05
+INV0491,A,Vijayawada,Normal,Male,Sports and Travel,370.11,1,18.51,388.62,2026-05-23,18:57,Credit card,370.11,4.7619,18.51,7.6,2026-05
+INV0492,B,Eluru,Member,Male,Sports and Travel,319.8,8,127.92,2686.32,2026-03-11,09:42,E-wallet,2558.4,4.7619,127.92,4.1,2026-03
+INV0493,C,Guntur,Normal,Male,Electronics,466.46,3,69.97,1469.35,2026-02-09,10:09,Cash,1399.38,4.7619,69.97,9.7,2026-02
+INV0494,C,Guntur,Normal,Female,Sports and Travel,134.43,5,33.61,705.76,2026-02-24,13:55,E-wallet,672.15,4.7619,33.61,9.9,2026-02
+INV0495,A,Vijayawada,Member,Male,Home and Lifestyle,120.87,2,12.09,253.83,2026-02-20,19:27,E-wallet,241.74,4.7619,12.09,5.0,2026-02
+INV0496,C,Guntur,Normal,Male,Health and Beauty,376.6,6,112.98,2372.58,2026-04-13,18:20,E-wallet,2259.6,4.7619,112.98,4.9,2026-04
+INV0497,C,Guntur,Member,Male,Sports and Travel,35.85,1,1.79,37.64,2026-04-21,09:00,Cash,35.85,4.7619,1.79,7.5,2026-04
+INV0498,B,Eluru,Normal,Male,Electronics,449.89,1,22.49,472.38,2026-01-08,09:16,Credit card,449.89,4.7619,22.49,5.3,2026-01
+INV0499,A,Vijayawada,Member,Male,Health and Beauty,418.95,6,125.69,2639.39,2026-03-13,21:14,Credit card,2513.7,4.7619,125.69,8.6,2026-03
+INV0500,A,Vijayawada,Normal,Female,Home and Lifestyle,234.97,5,58.74,1233.59,2026-01-06,13:21,Credit card,1174.85,4.7619,58.74,8.1,2026-01
